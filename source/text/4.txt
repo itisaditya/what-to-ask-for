@@ -1,0 +1,134 @@
+@ukiyoe | hand | Ukiyo-e | Japanese woodblock print
+w: Everything is flat and outlined, and you still feel the cold air. The sky fades once, at the top, and that is enough for night.
+o: Key line and fade | Remove the outline and the faded sky and it is a modern app illustration.
+s: Japanese woodblock print: night train on a trestle bridge, pine branch cropped huge in front, big moon, dark outlines, flat colour, bokashi fade at the top of the sky, wood grain, red title block.
+g: travel, tea, seasons, tattoos
+r: shading with light, neon, photo texture
+l: Hokusai, Hiroshige, Kawase Hasui
+m: travel | The West learned flat layers from here. ;; linocut | Also carved, but rougher and blacker.
+k: japanese art wave mountain print woodblock old japan fuji pine moon train
+f: calm old
+. 50 4 Bokashi | Ink wiped by hand on the block, so dark fades to light.
+. 37 33 Key line | One dark outline block holds every colour in place.
+. 88 60 Extreme crop | A tree cut off by the frame puts you right behind it.
+. 9 16 Cartouche | A small box for the title, part of the composition.
+
+@inkwash | hand | Ink wash | sumi-e, shan shui, brush painting
+w: The painter stops early and your mind paints the rest. The mist is bare paper, and you can feel it is damp.
+o: The untouched paper | Fill the gaps with grey and the air leaves the valley.
+s: Ink wash painting: black ink only on warm paper, two mountains fading into untouched paper, bamboo in a few dry strokes, one fisherman in a tiny boat, a red seal. Leave more than half the page empty.
+g: calm, tea, poetry, title pages
+r: colour, outlines, filling the page
+l: Sesshū Tōyō, Chinese mountain-and-water scrolls
+m: minimal | The same emptiness with no brush. ;; watercolour | Colour and sunshine.
+k: chinese painting japanese ink black white mountain mist bamboo zen calligraphy brush
+f: calm handmade
+. 62 88 Reserved white | Paper left alone becomes mist, water and sky.
+. 88 72 Dry brush | A thirsty brush skips, so the stroke shows its speed.
+. 35 22 Graded wash | One stroke from dark to nothing.
+. 31 75 Small human | A person the size of an ant tells you about the mountain.
+
+@watercolour | hand | Watercolour | line and wash, travel sketch
+w: You can see the water deciding things. It forgives itself, so you relax.
+o: The wet edges | Fill the shapes evenly and it is a paint-by-numbers app.
+s: Loose watercolour sketch of a yellow Goan house with blue shutters and bougainvillea: wet edges, pooled pigment, granulation, white paper left for light, loose pencil lines that miss the paint.
+g: travel notes, menus, wedding cards
+r: black outlines, even colour, sharp corners everywhere
+l: Milind Mulick, John Singer Sargent
+m: inkwash | Fewer strokes, no colour. ;; impression | Thick paint instead of water.
+k: soft painting house flowers sketch travel journal goa paint wash light pastel handmade
+f: calm handmade
+. 60 10 Wet-in-wet | Colour dropped on damp paper spreads by itself.
+. 78 30 Pooled edge | Paint dries darkest at the rim. Only water does that.
+. 94 60 White of the paper | The brightest light is paper nobody touched.
+. 40 48 Loose line | Pencil goes one way, paint goes another. Both are right.
+
+@impression | hand | Impressionism | broken colour, plein air painting
+w: Up close it is a mess of strokes. Step back and it rains. Your eye does the mixing.
+o: The separate strokes | Smooth them out and it is a blurry photo of a wet street.
+s: Impressionist oil painting: rainy evening street, umbrellas, a black-and-yellow taxi, lamps reflected on the road, short separate strokes of unmixed colour, violet shadows instead of black.
+g: weather, cities, nostalgia
+r: outlines, black, fine detail
+l: Claude Monet, Berthe Morisot, Camille Pissarro
+m: expression | Paints the feeling. This one paints the light. ;; pixel | Small pieces of colour too, if you think about it.
+k: monet oil painting brush strokes rainy street umbrella evening thick paint dabs
+f: calm warm
+. 60 12 Broken colour | Blue beside orange, unmixed. From far it shimmers.
+. 34 82 Vertical strokes | The brush follows the reflection down.
+. 32 72 Coloured shadow | Violet and blue. They almost never used black.
+. 10 28 Impasto | Paint thick enough to catch real light.
+
+@expression | hand | Expressionism | distorted painting, raw emotion
+w: The colours are wrong because the feeling is right. Nobody is green, and you know exactly that kind of morning.
+o: The distortion | Straighten it and colour it normally and it is five men on a train.
+s: Expressionist painting of a crowded local train: green face, orange sky, leaning windows, thick dark outlines, everything warped towards us, violent brush strokes, unnatural colours.
+g: anger, anxiety, protest, theatre
+r: accurate colour, straight walls, politeness
+l: Ernst Ludwig Kirchner, Edvard Munch, The Cabinet of Dr. Caligari
+m: cubism | Breaks the shape. This one bends it. ;; impression | Pretty weather.
+k: distorted face green crazy painting emotion scary colourful van gogh munch angry
+f: loud scary
+. 45 60 Arbitrary colour | Green skin, chosen for mood and not for truth.
+. 12 60 Distortion | The arm is too long because holding on takes forever.
+. 70 46 Heavy contour | Dark lines fence each shape in.
+. 45 15 Tilted space | Buildings lean in on you. No wall is safe.
+
+@cubism | hand | Cubism | faceted, many viewpoints at once
+w: You see the kettle from the front, the side and above at the same time. It is closer to how you remember a thing than how you look at it.
+o: Several viewpoints at once | Choose one viewpoint and it is a kettle.
+s: Analytic cubism still life of a kettle, a chai glass and a newspaper: broken into straight-edged facets, each from a different angle, ochre, brown and grey only, pieces of printed text, shading that changes at every edge.
+g: complex ideas, music, memory
+r: bright colours, smooth curves, one clear view
+l: Pablo Picasso, Georges Braque, Juan Gris
+m: lowpoly | Also facets, but from one viewpoint. ;; collage | Took its newspaper from here.
+k: picasso broken shapes geometric abstract brown facets angles fragments kettle
+f: old cold
+. 43 47 Facet | A flat broken-off plane, lit from its own direction.
+. 45 28 Multiple viewpoints | The round top and the side of one kettle, together.
+. 30 82 Text fragment | A few real letters keep you on the table.
+. 72 12 Passage | Planes melt into the background, so you cannot say where things end.
+
+@linocut | hand | Linocut | block print, relief print
+w: Every white mark was dug out by hand. You can feel the wrist, so even a simple owl looks serious.
+o: The carving marks | Leave the block uncarved and it is a logo of an owl.
+s: Linocut print: owl in front of a moon, black ink plus one flat yellow, white gouge marks that follow the feathers and radiate through the sky, uneven ink, hand-torn paper, edition number in pencil.
+g: book covers, coffee bags, protest, cards
+r: grey tones, thin black lines, perfect edges
+l: Chittaprosad, Pablo Picasso's linocuts, Elizabeth Catlett
+m: engraving | Thin black lines. Here the white is cut. ;; ukiyoe | Many blocks, softer hand.
+k: block print owl black white carved stamp woodcut handmade print rough
+f: handmade dark
+. 15 20 Gouge mark | One push of the tool. Thick in the middle, pointed at the ends.
+. 40 70 Directional cutting | Cuts follow the body, so flat black turns round.
+. 52 18 Second block | One flat extra colour, printed first.
+. 8 99 Edition number | 7/40 means the seventh print out of forty.
+
+@engraving | hand | Engraving | etching, banknote line, crosshatch
+w: There is no grey ink here. Lines get fatter in the dark and thinner in the light, and a goat appears.
+o: Line thickness | Make all the lines equal and the goat is a flat sticker.
+s: Banknote-style engraving: portrait of a goat built only from fine lines that curve around the form, thicker in shadow, cross-hatching in the darkest parts, oval frame, guilloche patterns, one green ink.
+g: labels, certificates, whisky, mock-serious jokes
+r: grey fills, blur, a second bold colour
+l: Gustave Doré, Albrecht Dürer, any banknote in your pocket
+m: linocut | Bold and white-line. ;; popart | Dots do this job there. Here lines do it.
+k: money banknote lines etching old illustration crosshatch detailed portrait vintage currency
+f: old clean
+. 55 60 Contour hatching | Lines wrap around the nose like string, so you feel the curve.
+. 62 78 Cross-hatching | A second set of lines for real darkness.
+. 92 60 Guilloche | Lace made by a machine, hard to copy. That is why banknotes have it.
+. 50 87 High-contrast serif | Thick stems and hairlines. Type with a certificate.
+
+@stained | hand | Stained glass | leaded glass, church window
+w: The picture is the lamp. Light comes through it at you, so even a moth feels like an event.
+o: The black lead lines | Take them out and the colours bleed into a warm smudge.
+s: Stained glass window: moth flying to a bright lamp, every shape a separate piece of streaky coloured glass, thick black lead lines between pieces, light coming from behind, rectangular border.
+g: music art, festivals, anything holy or funny
+r: thin lines, dark glass everywhere, tiny details
+l: Chartres Cathedral, Louis Comfort Tiffany
+m: nouveau | Draws the same thick outline on paper. ;; destijl | Black lines and colour with no light behind.
+k: church window colourful glass mosaic light butterfly moth bright windows
+f: loud warm
+. 30 48 Lead lines | Strips of lead hold the glass, so the drawing must be built from them.
+. 50 20 Transmitted light | Light passes through the colour. A print can only reflect it.
+. 80 90 Streaky glass | Each piece is uneven. That makes it glass.
+. 20 41 Simplified shape | Glass breaks at thin corners, so every shape stays simple.

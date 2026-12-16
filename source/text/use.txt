@@ -1,0 +1,94 @@
+neonsign | as a real neon sign | one continuous line of bent glass tube, white-hot core, coloured halo, light spilling onto a dark brick wall behind it. Nothing else in the picture is lit.
+neonnoir | in neon-noir | heavy rain at night, nearly everything black, lit only by coloured signs you can see in the frame, volumetric beams in the mist, specular reflections smeared down a wet road, people as silhouettes.
+cyberpunk | in a cyberpunk city | giant holograms above poor, crowded buildings, tangled cables, laundry, rain, magenta and cyan rim light. High tech and low life in the same frame, with lots of visual clutter.
+synthwave | in synthwave | huge striped sunset sun, glowing perspective grid floor, black silhouettes in front, purple to hot pink, early 1980s, empty and calm.
+vaporwave | in vaporwave | pastel pink, lilac and cyan haze, a marble bust or column, checkerboard floor to the horizon, old Windows pop-ups, Japanese text, VHS softness.
+blacklight | as a blacklight poster | fluorescent green, pink, orange and yellow ink in wavy flow lines, thick black outlines, drips, pure black behind, everything bending around one focal point.
+noir | in film noir | black and white, one hard light from the side through a gobo of window blinds, stripes of shadow, haze in the air, most of the frame pure black negative space.
+acid | as an acid graphics flyer | liquid chrome shapes, a mesh-warped checkerboard, toxic green on black, spiky lettering that is nearly illegible, barcodes and micro text in the corners.
+wasteland | in a dry post-apocalyptic wasteland | orange dust haze with strong atmospheric perspective, low sun straight into the lens, broken everyday things half buried, one lone figure for scale.
+overgrown | as an overgrown ruin | moss, roots and hanging vines taking back something people used every day, one shaft of god rays through green mist, vines framing the top, one wild animal and no people.
+dieselpunk | in dieselpunk | 1930s streamlining, riveted steel with visible panel lines, smoke, searchlight beams, airships, sepia and soot, seen head-on and from low down so it looms.
+grimdark | in grimdark | dead-centre symmetry, spikes and horns, skulls as a repeated motif, everything burning behind it, orange rim light, sparks in the air, almost no colour except fire.
+cosmic | as cosmic horror | something enormous in layered green fog, only parts of it revealed, one tiny warm light in front for scale, black water, no horizon.
+biomech | as something biomechanical | bones that are also machine parts, spine and rib shapes repeated, everything fused with soft melted joins, a wet grey-brown sheen, light far away at the end.
+concrete | as brutalist architecture | one monumental raw concrete form, board-marked texture, flat grey sky, a line of tiny people at the bottom for human scale, one small red accent.
+gothic | in gothic | a black silhouette backlit by a full moon, everything tall, thin and pointed, bare branches, small yellow lit windows, bats, blue-black night.
+atomic | as a 1958 atompunk magazine cover | tail fins, glass domes, ringed planets, starbursts, teal and tomato red, an excited brush-script title, worn offset print.
+steampunk | in steampunk | the mechanism left open so you see how it works, layered brass gears, rivets, copper pipes, pressure gauges, old patina, dark wood, warm lamp light.
+cassette | in cassette futurism | beige plastic, fat mechanical keys, amber phosphor text on a curved CRT screen, a tape slot, knobs grouped and labelled, dim room, slight grime.
+solarpunk | in solarpunk | white buildings with plants as part of the structure, solar panels shaped like petals, water, steps and people first, big open sky, painted in thick brush strokes.
+spaceage | in a 1960s space-age interior | seamless white curves, moulded furniture in one saturated accent colour, diffuse light from glowing panels, one tiny person far away for scale.
+hud | as a sci-fi HUD on black | thin cyan wireframe, rings, ticks and tiny greebles of data, one callout on a leash, and exactly one orange accent on the thing that matters.
+y2k | in Y2K style, around 2000 | bubbly chrome that reflects the sky, ice blue gradient, an orbit ring, translucent bubbles, lens sparkles, tiny techno text.
+indofuture | in Indofuturism | temple architecture as technology, tiered gopuram ornament, yantra geometry drawn like an orbit chart, one cyan seam of light, plum and saffron, families watching.
+surreal | as a surrealist painting | painted completely realistically, calm empty horizon, long shadows, and exactly one impossible thing: two things that do not belong, side by side.
+psychedelic | as a 1967 psychedelic rock poster | lettering melted to fill its whole shape, contour lines echoing outwards like ripples, pure vibrating colours of equal brightness, thick outlines, one calm spot in the centre.
+liminal | in a liminal space | an ordinary place with nobody in it, flat fluorescent light, the same pillar or door repeated, still water or bare floor, corners that hide what comes next, slightly grainy photo.
+dreamcore | in dreamcore | low-resolution early-2000s photo, over-bright grass and pink sky, one uncanny thing, a path to nowhere, an orange timestamp, JPEG damage, a caption in a default serif font.
+opart | as op art | pure black and white, one simple shape repeated and changed in size step by step until the flat page bulges. No outlines, no shading, no grey.
+glitch | as glitch art | red and blue channels split sideways, pixel-sorted streaks, displaced macroblocks of raw colour, scan lines, with one part left clean so people still know what it is.
+analog | as an analog horror VHS frame | tracking noise, REC and a timestamp, dim green-brown light, something with slightly wrong proportions far away, and one polite official message on screen.
+impossible | as an impossible object | isometric view with no vanishing point, three flat tones per colour, one false joint that cannot exist, a tiny person walking on it, soft pastel sky.
+symmetry | in a perfectly symmetrical frame | camera flat to the wall, the subject dead on the central axis, everything beside it in mirrored pairs, a limited pastel palette, a chapter title on top.
+onepoint | in one-point perspective | camera exactly centred, every line leading to one vanishing point, a loud repeating pattern on the floor, identical things on both sides in rhythm, one small dark shape at the end.
+tealorange | in a teal and orange grade | deep teal everywhere, and one warm source that lights only what matters, with quick falloff into the dark.
+bleach | in a bleach bypass look | almost no colour, crushed blacks, blown highlights, heavy film grain, rain or smoke, strong lines leading to the light.
+giallo | in giallo horror lighting | pure red, blue and green light with no visible lamp, each colour kept to its own area, frames inside frames, a checkerboard floor, deep black shadows.
+golden | at golden hour | camera facing the low sun, everything backlit with a gold rim, light coming through thin things so they glow, dust in the air, soft flare, warm haze.
+amber | in a storybook colour grade | shadows pushed green, lights pushed gold, everything in the room agreeing, a lamp you can see doing the lighting, and exactly one saturated red accent.
+chiaro | in chiaroscuro | one warm key light from the left, near-black background, bright specular highlights, edges lost in the dark, the lightest thing beside the darkest. Most of the frame in shadow.
+nouveau | as an Art Nouveau poster, around 1900 | long whiplash lines, plant stems, a decorated halo behind, one thick contour around everything, muted gold, teal and plum, lettering that grows out of the frame.
+artdeco | as an Art Deco poster | gold line on deep green-black, sunburst behind, stepped ziggurat shapes, fans and parallel lines repeated many times, perfect symmetry, thin geometric lettering.
+constructivism | as a Constructivist poster | red, black and cream only, everything tilted on one steep diagonal, heavy block letters reversed out of bars, a cut-out halftone photo, rough ink.
+bauhaus | as a Bauhaus poster | built only from circles, squares and triangles in red, blue and yellow, black structural bars, lowercase geometric sans, strict alignment, cream paper.
+destijl | in De Stijl | only horizontal and vertical black lines of different thickness, a few planes of red, blue and yellow, lots of active white, no curves, no diagonals, asymmetrical balance.
+swiss | as a Swiss style poster | one flat colour, one sans-serif typeface in two sizes only, text flush left on a strict grid, and one big shape that is also the information. Nothing decorative.
+midcentury | as a 1950s mid-century illustration | loose black line, flat colour shapes slipped off their outlines, biomorphic blobs and starbursts behind, a bouncing line of letters, mustard, teal, coral and cream.
+travel | as a vintage screen-print travel poster | five or six flat colour layers stepping from pale and far to dark and near, a banded sky, one small thing for scale, the name in big letters at the bottom.
+popart | as a pop art comic panel | cropped very close, Ben-Day dots for shade, thick black outlines, flat red, yellow and blue spot colours, one shouting speech burst.
+punk | as a punk zine flyer | photocopied high-contrast halftone picture, torn edges and visible tape, ransom-note letters from different magazines, hot pink and black, ink blots, marker handwriting.
+memphis | in Memphis style, 1980s | a stack of simple shapes, each with a different loud pattern (squiggles, dots, stripes, checks), thick black outlines, pink, teal, yellow and blue.
+grunge | as a 90s grunge poster | distressed letters in mixed sizes, broken across lines and falling off the page, layers printed over each other, rust, olive and bone, scratches, burnt edges.
+collage | as a paper collage | photos from different worlds with white scissor-cut edges and real shadows, sizes that make no sense together, torn coloured paper and tape behind.
+riso | as a risograph print | only pink, yellow and blue ink, see-through and overprinted to make orange and green, halftone shadows, grain, plates slightly misregistered, uncoated cream paper.
+maximal | in a maximalist style | pattern on every surface, no empty wall, pictures hung close together, one calm spot for the eye, and one colour repeated in at least five places to tie it all together.
+minimal | as a minimalist poster | a huge empty page, one small subject placed off-centre, one thin line, one colour used once. No second idea.
+ukiyoe | as a Japanese woodblock print | dark key lines, flat colour, a bokashi fade at the top of the sky, something cropped huge in front, wood grain, a red cartouche for the title.
+inkwash | as an ink wash painting | black ink only on warm paper, graded washes that fade into untouched paper, a few dry brush strokes, one tiny person for scale, one red seal. More than half the page empty.
+watercolour | as a loose watercolour sketch | wet-in-wet colour, pooled edges, granulation, the white of the paper left for light, pencil lines that miss the paint a little.
+impression | as an Impressionist oil painting | short separate strokes of unmixed colour, thick impasto where light hits, violet and blue shadows instead of black, no outlines. The light matters more than the thing.
+expression | as an Expressionist painting | colours chosen for the feeling and not for truth, leaning walls, stretched shapes, thick dark contours, violent brush strokes.
+cubism | in analytic cubism | broken into straight-edged facets, each seen from a different angle, ochre, brown and grey only, scraps of printed text, shading that changes at every edge.
+linocut | as a linocut print | black ink plus one flat colour, white gouge marks that follow the form and radiate through the background, uneven ink, hand-torn paper, edition number in pencil.
+engraving | as a banknote-style engraving | built only from fine lines that curve around the form, thicker in shadow, cross-hatched in the darkest parts, an oval frame, guilloche patterns, one ink.
+stained | as a stained glass window | simplified shapes, each a separate piece of streaky coloured glass, thick black lead lines between pieces, light coming from behind, a border of small blocks.
+madhubani | as a Madhubani painting from Mithila | double outlines with fine hatching between them, profile faces with a big frontal eye, flat natural colours, a flowered border, and every gap filled with leaves and dots.
+warli | as a Warli painting | white rice-paste stick figures made of two triangles on red-brown mud, arranged in a spiral around the centre, with huts, trees and hills at the edges. One colour only.
+gond | as a Gond painting | flat side view, every body filled with rows of fine dashes and dots that follow its shape, one thing growing into another, bright flat colours, dark outline, plain background.
+miniature | as an Indian miniature painting | profile faces with a large eye, the floor tilted up so you see the whole carpet, jewel colours and shell gold, very fine brushwork, a floral hashiya border on red.
+ajrakh | as an Ajrakh block print | reduced to one geometric motif and mirrored in every direction, with star-and-flower tiles, deep indigo and madder red, black and cream resist lines, a banded border, cotton weave visible.
+trucks | as Indian truck art | yellow, red and green panels, fat lettering with outline, shadow and highlight, peacocks and lotuses in loaded one-stroke brushwork, reflector borders, a warning against the evil eye in Hindi.
+filmposter | as a hand-painted 1970s Bollywood hoarding | a huge face in orange, red and green palette-knife strokes, cool shadow against hot light, one prop treated like a star, a cracked 3D Hindi title, explosion behind.
+matchbox | as a vintage Indian matchbox label | one emblem head-on inside sunburst rays, an ornate frame, the name on a ribbon banner in heavy serif, a Hindi line, three inks only, plates slightly slipped.
+kolam | as a sikku kolam | white rice flour on a wet red floor, a diamond of pulli dots, one continuous line looping around every dot and crossing itself, the same from all four sides.
+pixel | as 16-bit pixel art | hard square pixels all the same size, a limited palette, dithered sky, small readable sprites, clean jaggies, no smooth edges and no blur.
+voxel | as voxel art | made only of small cubes, on a floating island like a diorama, stepped slopes, slight colour changes from cube to cube, soft sunlight, plain sky, seen slightly from above.
+lowpoly | as low poly 3D | large flat triangles, one tone per facet and no blending across edges, a clear silhouette, low warm sun, no textures.
+isometric | as an isometric cutaway | parallel projection with no vanishing point, seen from a corner at 30 degrees, two walls removed, small well-made things that tell you who lives there, warm light.
+cel | in anime cel shading | two flat tones per colour with a hard edge between them, dark ink outlines, white shine shapes, big clouds, speed lines for movement.
+clay | as claymation | simple balls and rolls pressed together, visible thumbprints and lumps, slightly uneven eyes, matt plasticine colours, a real tiny set with a seamless backdrop, soft light, shallow focus.
+papercraft | as layered cut-paper art | rings of coloured card, each layer casting a soft shadow on the next, visible paper grain, light at the back and dark at the front.
+dither | as a 1-bit dithered image | only two colours, all shading made from scattered square dots (error diffusion), one hard light shape, visible pixels, like an old computer screen.
+skeuo | as a skeuomorphic interface | real materials such as brushed metal, wood and glass, knobs that look like they turn, buttons with a clear pressed state, needle gauges, one light from above.
+aero | as a Frutiger Aero interface, around 2007 | glossy glass panels, jelly buttons with a white highlight, sky and grass behind, soap bubbles, lens blur, rounded humanist type, faint reflections.
+flat | as a flat design interface | solid colours only, no shadows, no gradients, no outlines, simple geometric illustration, one bold friendly sans-serif, and one colour that always means "tap me".
+neumorph | as a neumorphic interface | everything the same pale colour as the background, shapes pushed out or pressed in by one light and one dark soft shadow, one accent colour for whatever is active.
+glass | as a glassmorphic interface | frosted translucent cards over bright blurred colour, a thin light edge, soft shadow, white text, and a solid button for the main action.
+neobrutalism | as a neobrutalist interface | thick black outlines, hard offset shadows with no blur, flat clashing colours, heavy grotesque type, square corners, loud labels.
+brutalist | as a brutalist web page | browser defaults left alone: Times, blue underlined links, grey buttons, visible tables, file names and sizes shown honestly, one huge headline, no decoration.
+bento | as a bento grid | rounded tiles of different sizes with the same gap everywhere, one idea per tile, the biggest tile for the main thing, one strongly coloured tile for the main action.
+darktool | as a dark pro tool interface | near-black background, hairline dividers, small dense rows, three greys for text, one accent colour only for what is active, visible keyboard shortcuts, tabular numbers.
+win95 | as a Windows 95 program | grey bevelled windows, navy title bar with three square buttons, pixel font, sunken panels, a default button with a dark edge, teal desktop, taskbar.
+terminal | as a terminal interface | one colour on black, monospaced type only, box-drawing characters for frames, ASCII art, block characters for progress bars, key hints in one line at the bottom.
+editorial | as an editorial magazine layout | huge high-contrast serif title overlapping a photo, very small text beside it, italic details, thin rules, a drop cap, uneven columns, one accent colour, generous margins.

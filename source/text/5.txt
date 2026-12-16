@@ -1,0 +1,134 @@
+@madhubani | india | Madhubani | Mithila painting
+w: Nothing is allowed to be empty. You keep finding one more flower, so the picture feels generous.
+o: Double lines and full gaps | Use single lines and leave the gaps and it is a colouring book.
+s: Madhubani painting from Mithila: two fish circling a lotus, double outlines with fine hatching between them, big eyes, flat natural colours, flowered border, and every gap filled with leaves and dots.
+g: weddings, textiles, festive packaging
+r: empty space, shading, perspective
+l: Sita Devi, Ganga Devi, the painted walls of Mithila in Bihar
+m: gond | Fills the body. This one fills the world around it too. ;; maximal | The sofa version.
+k: indian folk art fish lotus bihar mithila flowers border traditional painting
+f: indian loud
+. 37 41 Double line | Two outlines with tiny stitches between them. The signature of the style.
+. 29 32 Frontal eye | Side face, front eye. It looks at you while swimming away.
+. 62 58 Horror vacui | Every gap gets a leaf. Emptiness is bad luck.
+. 50 6 Border | A frame of flowers turns a wall into a page.
+
+@warli | india | Warli | Warli painting, white on mud
+w: Two triangles and a circle make a person. Fifty of them in a spiral make a village you want to join.
+o: The spiral dance | Stand them in rows and it is a school assembly.
+s: Warli painting: white rice-paste stick figures made of two triangles on red-brown mud, dancing in a spiral around a tarpa player, with huts, trees, hens and hills at the edges.
+g: community, festivals, walls, simple animation
+r: colour, faces, realistic bodies
+l: Jivya Soma Mashe, village walls in Palghar, Maharashtra
+m: gond | Full of colour and pattern. ;; engraving | Lines that describe. These lines celebrate.
+k: stick figures indian tribal white brown dance village circle triangles maharashtra folk
+f: indian calm
+. 50 25 Stick grammar | Triangle up, triangle down, a circle. Everyone can draw it.
+. 78 58 Spiral composition | The line keeps turning inward and takes you with it.
+. 52 55 Centre | The tarpa player. The whole village turns around his breath.
+. 12 88 Monochrome | One white on one brown. The shapes do all the talking.
+
+@gond | india | Gond art | Pardhan Gond painting
+w: The skin of the deer is made of music. Your eye follows the dashes round and round and the animal starts to breathe.
+o: The infill pattern | Fill the bodies with plain colour and it is a nursery poster.
+s: Gond painting: deer whose antlers grow into a tree full of birds, every body filled with rows of fine dashes and dots that follow its shape, bright flat colours, dark outline, plain background.
+g: children's books, forests, textiles
+r: shading, realistic fur, empty bodies
+l: Jangarh Singh Shyam, Bhajju Shyam
+m: madhubani | Fills the background too. ;; linocut | Also follows the body with marks.
+k: deer tree antlers indian tribal art dots dashes animals birds folk madhya pradesh
+f: indian calm
+. 58 69 Infill | Rows of dashes that follow the outline inwards, like rings in a tree.
+. 42 33 Metamorphosis | Antlers become branches. Nobody explains it.
+. 40 58 Signature pattern | Each artist has their own marks. You can tell who painted it.
+. 60 54 Flat profile | Side view, no shadows, plain ground.
+
+@miniature | india | Indian miniature | Mughal, Rajput and Pahari painting
+w: You see the carpet from above, the lady from the side and the palace from the front. Each thing gets its best angle, so there is time to read it.
+o: Jewel colour and gold | Dull the pigments and the palace turns to dust.
+s: Indian miniature painting: woman alone on a palace terrace at night looking at her phone, profile face with a large eye, carpet seen from above, gold lightning in dark clouds, fine brushwork, floral border on red.
+g: stories, invitations, jokes with manners
+r: perspective, cast shadows, thick strokes
+l: Nainsukh, the Pahari and Mughal workshops
+m: indofuture | Takes the ornament to space. ;; editorial | Also cares about the margin.
+k: mughal painting rajasthani king palace woman traditional indian old manuscript gold border
+f: indian old
+. 55 85 Tilted plane | The carpet lies flat towards you because its pattern matters.
+. 56 50 Profile with full eye | The classic face: side view, whole eye.
+. 24 25 Shell gold | Real powdered gold, saved for lightning and jewellery.
+. 6 50 Hashiya | The painted margin. Sometimes the finest part of the page.
+
+@ajrakh | india | Ajrakh | block print, resist-dyed cloth
+w: One small block, stamped hundreds of times, and it looks like a night sky with rules. Your eye relaxes because the pattern never ends.
+o: The mirrored block | Turn each block at random and the stars break.
+s: Ajrakh block print: star-and-flower tile mirrored in every direction, deep indigo and madder red with black and cream resist lines, banded border, slightly uneven printing, cotton weave visible.
+g: textiles, packaging, backgrounds
+r: random placement, bright synthetic colours
+l: Ajrakhpur in Kutch, the Khatri printers
+m: madhubani | Drawn freely. This one is engineered. ;; opart | Pattern that attacks. This one calms.
+k: indian fabric block print kutch indigo red pattern textile star tiles kurta saree
+f: indian calm
+. 50 50 Repeat | One tile, again and again. Design the join and the rest is free.
+. 50 33 Symmetry | Up, down, left and right all match, so joins disappear.
+. 50 7 Border | A quieter band tells you where the cloth ends.
+. 33 36 Block join | The tiny misfit between stamps. That is how you know it is handmade.
+
+@trucks | india | Indian truck art | Horn OK Please, truck lettering
+w: It is made to be read at sixty from behind in the rain. Outline, shadow, highlight, and then a proverb.
+o: Outline, shadow and highlight | Use flat letters and it is a road sign.
+s: Indian truck art: yellow, red and green panels, HORN OK PLEASE in fat letters with outline, drop shadow and highlight, two peacocks and a lotus in loaded brush strokes, a warning against the evil eye in Hindi.
+g: food, street brands, travel, festivals
+r: thin fonts, one colour, seriousness
+l: any highway dhaba at night
+m: filmposter | The same painters, sometimes. ;; matchbox | Smaller, with fewer colours.
+k: horn ok please lorry indian street painting lettering peacock lotus dhaba highway colourful
+f: indian loud
+. 20 8 Triple lettering | Colour, outline and shadow. It reads from fifty metres.
+. 50 50 One-stroke petal | Two colours on one brush make light and shade in one go.
+. 50 70 Nazar line | "बुरी नज़र वाले..." Words that work as protection.
+. 7 50 Reflector motif | Safety stickers turned into a border.
+
+@filmposter | india | Painted film hoarding | hand-painted Bollywood poster
+w: A face four metres tall and every feeling at full volume. You can smell the interval samosa.
+o: The knife marks | Smooth the paint and it is a vector moustache.
+s: Hand-painted 1970s Bollywood poster: huge angry moustached face in orange, red and green knife strokes, hero raising a glass of chai, flying truck, 3D cracked Hindi title, explosion behind.
+g: launches, birthdays, mock-heroic anything
+r: small faces, subtlety, flat colour
+l: Diwakar Karkare's posters for Deewaar and Amar Akbar Anthony
+m: expression | The same wrong colours for sadder reasons. ;; trucks | Letters by the same school.
+k: bollywood poster old hindi movie painted moustache angry hero explosion title film
+f: indian loud
+. 38 34 Palette-knife planes | Colour laid on in flat slabs. The face is built like a wall.
+. 69 38 Cool shadow | Green in the shadow, orange in the light. Skin that fights.
+. 50 87 3D title | Thick cracked letters with a sunset poured inside.
+. 18 65 Prop as character | The glass is as important as the hero.
+
+@matchbox | india | Matchbox label | Sivakasi label, phillumeny
+w: It had to sell for one coin from a dusty shelf. One picture, one name, one frame. Most logos never get that clear.
+o: The frame and the rays | Take them off and the bus is lost on the page.
+s: Vintage Indian matchbox label: a bus head-on inside a sunburst circle, ornate frame, brand name in heavy serif with shadow, Hindi line, red, yellow and dark blue ink only, rough misaligned printing.
+g: logos, stickers, snacks, small brands
+r: gradients, more than three inks, tiny details
+l: Sivakasi labels, matchbox collectors' albums
+m: trucks | Bigger and hand-painted. ;; riso | The modern cousin of this cheap print.
+k: matchbox vintage label indian old logo badge bus retro sticker sunburst
+f: indian old
+. 50 50 Emblem | One object, seen straight on, easy to remember.
+. 22 48 Sunburst rays | Stripes that push the bus towards you.
+. 50 75 Ribbon banner | Text that looks like an award.
+. 12 60 Plate slip | Yellow peeks out beside red. Three inks, printed one after another.
+
+@kolam | india | Kolam | sikku kolam, rice-flour line
+w: One line goes round every dot and comes home. You try to follow it, lose it, start again, and five quiet minutes pass.
+o: The unbroken line | Leave only the dots and it is a tray of buttons.
+s: Kolam in white rice flour on a wet red floor: a diamond of dots, one continuous line looping around every dot and crossing itself, four-way symmetry, a small lotus at each point, lamp and marigolds at the doorstep.
+g: welcome, festivals, calm logos, loading screens
+r: filled shapes, colour, a broken line
+l: doorsteps in Tamil Nadu before sunrise
+m: ajrakh | Repeats a stamp. This repeats a movement. ;; opart | Pattern with no hand in it.
+k: rangoli white lines dots floor south indian pattern loops door tamil symmetrical
+f: indian calm
+. 50 28 Pulli | The dots come first. They are the grid.
+. 42 49 Crossing | At each gap the line crosses or turns back. That is the only rule.
+. 50 58 Single stroke | This one is truly one line. I checked.
+. 80 32 Rotational symmetry | Turn it a quarter and it is the same.

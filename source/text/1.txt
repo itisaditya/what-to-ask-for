@@ -1,0 +1,359 @@
+@neonsign | neon | Neon sign | neon lettering, tube sign
+w: In the dark your eye goes straight to the brightest thing. Neon has been using that trick to sell beer for a hundred years.
+o: The glow | Switch off the halo and the spill on the wall and all you have left is pink wire.
+s: Draw it as a real neon sign: one continuous bent glass tube, white-hot core, coloured halo, light spilling onto a dark brick wall. Nothing else is lit.
+g: bar and café names, one short line, night posters
+r: more than about five words, or a light background
+l: Las Vegas's Neon Museum, old Bombay hotel signs
+m: neonnoir | That is a whole street lit by neon. This is just the sign.
+k: glowing sign glowing letters tube light led bar sign light writing on wall
+f: loud dark
+. 44 25 Continuous line | A tube is one bent pipe, so the drawing never lifts the pen.
+. 50 50 Hot core | The middle burns almost white. The colour only lives at the edge.
+. 28 63 Light spill | The wall catches the colour. That is what makes you believe the lamp.
+. 50 79 Script lettering | Handwriting suits tubes because the letters already join.
+
+@neonnoir | neon | Neon-noir | neo-noir, rainy neon city
+w: Darkness hides most of the street, so your head fills in the danger. The wet road doubles every light for free.
+o: The darkness | Turn the lights on and it is a normal lane with a man who forgot the rain stopped.
+s: Neon-noir street at night in heavy rain: nearly black, lit only by coloured signs, reflections smeared down a wet road, one small figure with their back to us.
+g: thrillers, music covers, lonely city posts
+r: daylight, happy crowds, more than three light colours
+l: Blade Runner, Drive, Collateral
+m: noir | Same mood in black and white. ;; cyberpunk | Add machines and mess.
+k: glowing signs in rain night city wet road reflections lonely street umbrella dark street
+f: dark cold
+. 14 36 Practical light | A lamp you can see inside the picture. Here they do all the lighting.
+. 50 12 Volumetric light | Rain and mist catch the beam, so light itself has a body.
+. 51 72 Silhouette | A person shown only as a dark shape. We know nothing about him.
+. 42 92 Specular reflection | Wet ground acts like a broken mirror and stretches each sign.
+
+@cyberpunk | neon | Cyberpunk | high tech, low life
+w: It puts a miracle next to laundry. The future arrived and the rent is still due, and that gap is the whole feeling.
+o: The low life | Clean up the cables and the washing and it turns into a property advert.
+s: Cyberpunk city: giant holograms above a poor, crowded rooftop, tangled cables, laundry, rain, magenta and cyan light, one hooded person looking up.
+g: tech with an attitude, games, warnings
+r: clean streets, smiling people, only adding purple
+l: Akira, Ghost in the Shell, Blade Runner
+m: synthwave | That one is nostalgic and empty. This one is crowded and angry. ;; solarpunk | The hopeful answer to it.
+k: futuristic city hologram hacker wires robots dirty future night neon city japan
+f: dark future
+. 52 38 Hologram | See-through, scan-lined, huge. Advertising that has learned to swim.
+. 88 54 Lived-in detail | T-shirts on a line tell you people live under all this.
+. 34 79 Rim light | A thin bright edge that peels a black figure off a black background.
+. 72 9 Visual clutter | Cables on top of cables. The mess is on purpose.
+
+@synthwave | neon | Synthwave | outrun, retrowave
+w: It is homesickness for an 80s that only existed on cassette covers. The grid runs to the horizon, so it feels like driving forever.
+o: The grid | Take the floor lines away and the speed goes. It is just a sunset.
+s: Synthwave: huge striped sunset sun, glowing perspective grid floor, black palm silhouettes, one low 80s car driving away, purple to hot pink.
+g: music, arcade stuff, nights out
+r: green, realism, small text
+l: Kavinsky's Nightcall, Hotline Miami, 80s VHS covers
+m: vaporwave | Softer, weirder and half joking. This one is sincere.
+k: 80s sunset grid purple pink retro car palm trees miami eighties
+f: loud old
+. 50 35 Striped sun | Slices that get thicker towards the bottom. It is the logo of the whole style.
+. 48 70 Perspective grid | Lines meeting at one point. Early computer graphics, now pure nostalgia.
+. 12 45 Silhouette | Palms with no detail, so the sky keeps all the colour.
+. 50 88 Tail lights | The car is leaving. That is where the sadness comes from.
+
+@vaporwave | neon | Vaporwave | aesthetic, mallsoft
+w: Marble, old Windows and shopping-mall colours in one room. Things that do not belong together feel like a half-remembered advert.
+o: The pastel haze | Grey it out and it is an odd museum with a computer problem.
+s: Vaporwave: marble bust on a column, checkerboard floor to the horizon, pastel pink, lilac and cyan, old Windows pop-ups, Japanese text, VHS softness.
+g: playlists, ironic posts, odd merch
+r: dark colours, seriousness
+l: the Floral Shoppe album cover, 90s screensavers
+m: synthwave | That one races. This one floats. ;; y2k | Same decade of computers, zero irony.
+k: pink purple statue old windows computer japanese text aesthetic pastel 90s internet marble
+f: dreamy funny
+. 42 36 Classical bust | Museum sculpture used as decoration. Here, an elephant from no temple.
+. 78 72 Dead interface | An error window as ornament. The joke is that it is beautiful.
+. 35 88 Checkerboard floor | Flat tiles to infinity: the cheapest 3D trick of 1992.
+. 90 25 Foreign text | Japanese used for its shape. It says "the end of summer".
+
+@blacklight | neon | Blacklight poster | UV poster, fluoro poster
+w: Pure colours packed against black seem to switch on. The wavy rows give your eye no place to rest, so the picture looks like it breathes.
+o: The black | Remove the black lines and the same colours go flat and milky.
+s: Blacklight poster: fluorescent green, pink, orange and yellow in wavy bands, thick black outlines, pure black background, one staring eye.
+g: gig posters, stickers, T-shirts
+r: white background, pastel, thin lines
+l: 1970s head-shop velvet posters
+m: psychedelic | That one melts the lettering and has no black rule. ;; opart | Same buzz with no colour at all.
+k: fluorescent trippy bright colours on black mushroom eye uv glow poster 70s
+f: loud dreamy
+. 50 29 Focal point | Everything bends around one eye, so you cannot look away.
+. 15 38 Flow lines | Parallel waves pull your eye along like water.
+. 48 55 Drip | Melting is the oldest shortcut to "something is wrong here".
+. 40 94 Fluorescent ink | Colours that seem brighter than the paper. They need black beside them.
+
+@noir | neon | Film noir | black and white crime film
+w: Half the picture is hidden, so you start suspecting it. Shadows do the acting.
+o: The hard light | Fill the shadows in and he is just a man in a hat standing near a window.
+s: Film noir: black and white, one hard side light through window blinds, stripes across a man in a hat, smoke, and most of the frame pure black.
+g: mystery, confession, serious jokes
+r: colour, soft light, seeing the whole face
+l: Double Indemnity, The Third Man
+m: neonnoir | The same mood after someone invented coloured signs. ;; chiaro | The painter's version, warm and candlelit.
+k: black and white detective hat shadow blinds smoke old crime movie
+f: dark old
+. 55 24 Gobo | Anything put in front of a lamp to shape its shadow. Blinds are the classic.
+. 40 46 Hard light | A small bare source gives knife-edged shadows.
+. 12 60 Negative space | The black part is working. It is where the danger could be.
+. 70 30 Haze | Smoke gives the light something to land on.
+
+@acid | neon | Acid graphics | rave flyer, techno poster
+w: It dares you to read it. Warped, sharp and toxic, it tells you the party is for people who can work out where it is.
+o: The warp | Straighten the checkerboard and the danger leaves the room.
+s: Acid graphics rave flyer: liquid chrome shape, warped checkerboard, toxic green on black, spiky unreadable lettering, tiny technical text in the corners.
+g: techno nights, streetwear, zines
+r: friendliness, anything people must read quickly
+l: 90s rave flyers, Berlin club posters
+m: y2k | That chrome is friendly and blue. This chrome bites. ;; grunge | Broken by age. This is broken by software.
+k: chrome spiky rave techno green black warped checkerboard distorted metal lettering
+f: loud dark
+. 50 27 Liquid chrome | Metal drawn with stretched black and white bands, as if poured.
+. 22 22 Mesh warp | A flat pattern pushed out of shape like cloth.
+. 45 72 Illegible type | Letters treated as weapons first and words second.
+. 82 92 Micro text | Barcodes and tiny print. They mean nothing and look official.
+
+@wasteland | after | Wasteland | dry post-apocalyptic, desert apocalypse
+w: Everyday things you know, now broken and half buried. Your own road sign in the sand hits harder than any monster.
+o: The dust | Clear the air and it is an abandoned road on a nice day.
+s: Post-apocalyptic wasteland in India: orange dust haze, broken flyover, rusted auto-rickshaw, NH milestone, one walker and a dog, low sun straight into the lens.
+g: survival stories, climate, game covers
+r: green plants, crowds, blue sky
+l: Mad Max: Fury Road, Fallout
+m: overgrown | Same end of the world, but the plants won.
+k: post apocalyptic broken world desert ruins end of the world destroyed city rust dust survivor
+f: dark warm
+. 68 33 Atmospheric perspective | Far things fade into the colour of the air. Dust makes it stronger.
+. 70 70 Recognisable wreck | An auto you have sat in. That is why it hurts.
+. 27 80 Lone figure | One person makes the emptiness measurable.
+. 10 88 Environmental storytelling | The milestone says कल, "tomorrow". No caption needed.
+
+@overgrown | after | Overgrown ruin | green apocalypse, nature reclaims
+w: It is sad and relieving at the same time. We left and the place got better.
+o: The plants | Pull them out and it is an empty hall waiting for a tenant.
+s: Overgrown post-apocalyptic hall: moss, hanging vines, one shaft of light, a deer standing where people used to queue, soft green haze.
+g: hopeful endings, ambient music, book covers
+r: people, fire, hard orange light
+l: The Last of Us, Annihilation, photos of Pripyat
+m: wasteland | Same ending without the rain. ;; solarpunk | There the people stayed and behaved.
+k: abandoned building plants nature took over post apocalyptic green vines ruins forest
+f: calm dreamy
+. 48 53 God rays | Visible beams through mist. They tell you where to kneel.
+. 58 73 Focal animal | A wild thing indoors proves nobody is coming back.
+. 80 18 Framing | Vines close the top edge and push you into the middle.
+. 45 78 Reclaimed ground | Moss on a floor measures time better than a date.
+
+@dieselpunk | after | Dieselpunk | 1930s war machine look
+w: Everything is too heavy, too big and pointed at you. It sells power, then makes you wonder who holds it.
+o: Rivets and seams | Smooth the metal and the monster turns into a bathroom tap.
+s: Dieselpunk: huge riveted locomotive coming straight at us, 1930s streamlining, one white headlight, airships and searchlights above, sepia and smoke.
+g: alternate history, engines, strong coffee
+r: bright colours, plastic, anything digital
+l: Sky Captain and the World of Tomorrow, Iron Harvest
+m: steampunk | Brass, gears and Victorians. This is steel, oil and the 1930s. ;; artdeco | The same decade, dressed for dinner.
+k: giant machine train war 1930s airship riveted metal sepia searchlight industrial
+f: dark old
+. 50 44 Head-on angle | The camera stands on the track. You feel that in your knees.
+. 62 63 Panel lines | Seams and rivets show how big and how heavy it is.
+. 30 20 Searchlight beams | Diagonals in the sky make it wartime without one soldier.
+. 50 60 Streamlining | Curved bands that promise speed, taken from 1930s trains.
+
+@grimdark | after | Grimdark | dark fantasy, heavy metal fantasy
+w: No hope and excellent armour. It is so serious that it becomes fun.
+o: The backlight | Without fire behind him he is a black shape on a black wall.
+s: Grimdark: armoured knight facing us, spikes and horns, burning cathedral behind, orange rim light, skulls at his feet, sparks in the air, almost no colour except fire.
+g: metal bands, game art, gym playlists
+r: jokes, daylight, clean armour
+l: Warhammer 40,000, Berserk, Dark Souls
+m: gothic | Moonlit and romantic. This one wants blood. ;; cosmic | There the enemy does not even notice you.
+k: dark knight skulls fire armour evil fantasy metal album horns
+f: dark scary
+. 50 30 Symmetry | Dead centre, facing you. The pose of kings and idols.
+. 27 46 Spikes | Pointed shapes read as danger before you think about it.
+. 38 60 Rim light | Fire from behind draws the whole figure in one orange line.
+. 60 96 Motif | Skulls repeated until they become a pattern.
+
+@cosmic | after | Cosmic horror | Lovecraftian horror
+w: You are small and it has seen you. The fog keeps most of it hidden because you will imagine something worse.
+o: The fog | Show the whole creature and it is a rubber octopus at a bath.
+s: Cosmic horror: a tiny lantern boat on a black sea, something enormous in green fog, only its eyes and a few limbs visible, no horizon.
+g: horror stories, deep-sea games, 3 a.m. posts
+r: showing the monster, gore, daylight
+l: Lovecraft's stories, Bloodborne, Uzumaki
+m: analog | Fear from a broken tape. This is fear from size.
+k: monster eyes fog sea creature tentacles huge thing in the mist deep ocean scary
+f: scary dark
+. 50 88 Scale | The boat is one tenth of an eyelid. That comparison is the horror.
+. 38 52 Partial reveal | Show two eyes and hide the rest. The viewer builds the body.
+. 42 71 Warm against cold | One orange light in a green world. It looks very easy to put out.
+. 88 35 Layered fog | Each step back loses contrast, so depth looks endless.
+
+@biomech | after | Biomechanical | Giger style, alien machine
+w: Bones that are also pipes. Your brain cannot decide between alive and built, and that itch is the point.
+o: The melted joins | Give it clean edges and it is plumbing.
+s: Biomechanical tunnel: ribs and spine that are also machine parts, everything fused with soft joins, wet grey-brown sheen, light at the far end.
+g: sci-fi horror, synth covers, tattoos
+r: bright colour, sharp corners, logos
+l: H. R. Giger, Alien, the game Scorn
+m: grimdark | Armour over a body. Here the body is the armour.
+k: alien bones machine ribs tunnel creepy organic metal xenomorph skeleton pipes
+f: scary dark
+. 50 18 Spine motif | Vertebrae used like a ceiling beam.
+. 22 35 Rib repetition | The same curve again and again pulls you down the throat.
+. 50 49 Vanishing light | The only exit is bright and very far away.
+. 30 78 Organic blend | Two forms melting into each other with no seam.
+
+@concrete | after | Brutalist architecture | béton brut, concrete giant
+w: It was built to look permanent and it makes you feel temporary. A queue of people shows you how small you are.
+o: The tiny people | Remove the queue and you lose the size. It could be a model on a desk.
+s: Brutalist architecture: raw concrete slab with a huge round hole, flat grey sky, a line of tiny people with umbrellas at the bottom, one red light.
+g: dystopia, institutions, serious album art
+r: colour, trees, decoration
+l: Chandigarh's Capitol Complex, London's Barbican
+m: brutalist | Websites borrowed the name for showing raw material.
+k: huge concrete building grey government soviet giant building small people dystopian
+f: cold dark
+. 50 24 Monumental form | One simple shape at absurd size beats any ornament.
+. 70 86 Human scale | People are the ruler. Without them big means nothing.
+. 50 75 Accent | One red dot in a grey picture. It looks like it is watching.
+. 50 62 Board-marked concrete | The wood grain of the mould stays in the wall. Raw on purpose.
+
+@gothic | after | Gothic | gothic horror, haunted castle
+w: Pointed things against a moon. Children know this one is scary before they know the word.
+o: The moon behind | Move the moon and the castle has no edge, so it has no bite.
+s: Gothic castle on a hill in front of a full moon, bare branches, bats, small yellow windows, blue-black night, a crow in the graveyard.
+g: Halloween, ghost stories, chocolate boxes for adults
+r: round shapes, sunshine, modern things
+l: Nosferatu, Dracula covers, Crimson Peak
+m: grimdark | More armour, less romance. ;; noir | The same shadows, moved to a city.
+k: castle bats moon haunted halloween vampire spooky graveyard dark tree
+f: scary old
+. 66 18 Backlit silhouette | Dark shape, bright circle. It reads from across a room.
+. 66 10 Verticality | Everything points up and thin. That is the gothic line.
+. 66 28 Lit windows | Someone is home. That is worse than nobody.
+. 22 45 Bare branches | Cracks in the sky, drawn by a tree.
+
+@atomic | future | Atompunk | raygun gothic, 1950s future
+w: A future with lunch and no worries. You smile, then remember it never came.
+o: The old print | Remove the faded ink and folds and it stops being a promise from 1958.
+s: Atompunk magazine cover, 1958: finned red flying car with a glass dome, ringed planet, starbursts, teal and tomato, script title, worn offset print.
+g: retro product launches, diners, kids' science
+r: neon, darkness, realistic 3D
+l: The Jetsons, Googie coffee shops, Fallout's adverts
+m: spaceage | Ten years later, white plastic and very cool. ;; midcentury | The same years at home.
+k: 1950s future flying car retro space rocket jetsons old magazine cover
+f: funny old
+. 50 53 Tail fins | Cars dressed as rockets. Optimism made of sheet metal.
+. 80 30 Ringed planet | The shortest way to say "space".
+. 48 7 Brush script | Lettering that sounds excited out loud.
+. 10 41 Starburst | Spikes with dots, borrowed from atom models.
+
+@steampunk | future | Steampunk | Victorian sci-fi, brass and gears
+w: You can see how it works. Every gear is out in the open, and people trust what they can watch.
+o: The open gears | Put a lid on the machine and it is a wall clock.
+s: Steampunk clock face with the plate removed: layered brass gears, rivets, copper pipes, pressure gauges, dark wood, warm lamp light.
+g: whisky, escape rooms, board games
+r: gears glued on things that do not turn
+l: Howl's Moving Castle, BioShock Infinite
+m: dieselpunk | Steel, oil and the 1930s. ;; skeuo | The same love of real material, for phone screens.
+k: gears brass clock victorian machine old copper pipes steam cogs
+f: warm old
+. 45 45 Exposed mechanism | The inside is the decoration.
+. 20 12 Patina | Tarnish and warm stains. New brass looks fake.
+. 29 84 Analogue gauge | A needle turns a number into drama.
+. 12 50 Rivets | Small repeated dots that say "held together by hand".
+
+@cassette | future | Cassette futurism | used future, 80s sci-fi computer
+w: Chunky buttons make the future feel like a job. Someone works here, and the coffee is bad.
+o: The physical buttons | Swap the keys for a touchscreen and it is any office tablet.
+s: Cassette futurism console: beige plastic, fat mechanical keys, amber CRT text, tape deck, knobs and labels, dim room, slight grime.
+g: sci-fi interfaces, synth music, productivity jokes
+r: thin, glossy, touch anything
+l: Alien (1979), Alien: Isolation, Severance
+m: terminal | Only the screen, without the machine. ;; spaceage | Clean and curved. This is beige and tired.
+k: old computer spaceship console buttons 80s beige crt amber screen retro sci fi keyboard
+f: future old
+. 38 35 Phosphor text | One glowing colour on black, slightly blurry. Old tubes did that.
+. 35 75 Tactile controls | Keys you want to press. The eye can feel them.
+. 92 42 Media slot | A tape has to go in. The future needs objects.
+. 80 73 Grouped knobs | Controls for one job sit together. Real panels work like this.
+
+@solarpunk | future | Solarpunk | green future, hopeful future
+w: It shows a tomorrow you would move to. Plants and people share the building, so the future feels like shade.
+o: The greenery | Strip the plants and you are looking at a hotel.
+s: Solarpunk city by the water: white towers wrapped in plants, a bright clean sky, stepped ghats, sailboat, kites, people in colour, painted in thick brush strokes.
+g: climate, city ideas, anything hopeful
+r: smog, neon, chrome
+l: Castle in the Sky, Singapore's Gardens by the Bay
+m: overgrown | There the people left. Here they stayed. ;; cyberpunk | The future it argues with.
+k: green city plants on buildings future nature hopeful eco clean energy garden towers
+f: future calm
+. 66 50 Living architecture | Plants are part of the structure. The pot plant got promoted.
+. 25 85 People first | Walkers, steps, a river. The street belongs to feet.
+. 70 8 Solar crown | The power plant is allowed to be pretty.
+. 20 28 Open sky | Space above. Dark futures never give you that.
+
+@spaceage | future | Space age | 60s futurism, white plastic future
+w: White everywhere says "no dirt, no past". Then one loud colour tells you where to sit.
+o: The one loud colour | Make the chairs white too and it is a hospital.
+s: 1960s space-age interior: seamless white curved room, moulded lounge chairs in one saturated colour, round tables, soft ceiling panels, one person far away.
+g: product launches, fashion, airlines that never existed
+r: wood, clutter, a second bright colour
+l: 2001: A Space Odyssey, Verner Panton, Eero Saarinen's TWA terminal
+m: atomic | Earlier, finned and funny. ;; minimal | The same emptiness without the plastic.
+k: white spaceship interior 60s chairs futuristic lounge clean white room
+f: future clean
+. 50 48 Curved horizon | The floor bends up, so the room has no end.
+. 33 60 Single accent | One colour repeated. It becomes a path.
+. 51 30 Scale figure | A tiny person tells you the corridor is long.
+. 50 12 Diffuse light | Glowing panels with no visible lamp. No shadows, no time of day.
+
+@hud | future | HUD | FUI, sci-fi interface, heads-up display
+w: It looks like a thousand facts, yet one orange box tells you what matters. That is how a good screen works too.
+o: The hierarchy | Make everything the same colour and weight and you cannot find the danger.
+s: Sci-fi HUD on black: thin cyan rings, ticks and tiny data around a wireframe planet, with one orange target box as the only warm colour.
+g: trailers, dashboards in films, countdowns
+r: thick lines, two accents, real data people must use
+l: Iron Man, Oblivion, The Expanse
+m: darktool | The honest version, made for real work.
+k: sci fi interface iron man screen hologram radar target futuristic dashboard circles
+f: future cold
+. 66 36 Accent colour | One warm thing in a cold picture. You looked here first.
+. 45 46 Wireframe | A solid drawn only as its lines.
+. 15 10 Greeble | Detail that exists to look complicated.
+. 84 33 Callout | A label on a leash, tied to the thing it names.
+
+@y2k | future | Y2K | Y2K futurism, millennium bug look
+w: Shiny, blue and completely sure the internet will fix everything. It makes people who were there feel fourteen.
+o: The chrome reflection | Take the reflections off and the numbers turn to grey sausages.
+s: Y2K futurism, around 2000: bubbly chrome numerals, ice blue gradient, orbit ring, soap bubbles, lens sparkle, tiny techno text.
+g: throwback parties, pop covers, phone nostalgia
+r: earthy colour, serif fonts, paper texture
+l: the PlayStation 2 start-up screen, Wipeout, the first iMacs
+m: aero | Five years later, with grass and glass. ;; acid | The same chrome after something went wrong.
+k: 2000s shiny chrome bubbles blue futuristic old internet silver letters millennium
+f: future loud
+. 50 55 Environment reflection | Chrome has no colour of its own. It copies a sky and a floor.
+. 28 36 Lens sparkle | A four-point star. It means "new" and also "shampoo".
+. 70 40 Orbit ring | A loop around a logo. Every company had one.
+. 18 80 Translucency | Bubbles and clear plastic: see-through meant honest.
+
+@indofuture | future | Indofuturism | Desi futurism, South Asian sci-fi
+w: The future usually looks like Tokyo or Texas. Put a gopuram on the launchpad and suddenly it is yours.
+o: The ornament | Scrape the carving off and it is a grey stack of boxes.
+s: Indofuturism: temple gopuram as a starship, kolam geometry ringed around a huge moon, stepwell landing pad, people in saris watching, plum, saffron and cyan light.
+g: Indian sci-fi, festival tech, gods and gadgets
+r: using one motif as a sticker on a Western spaceship
+l: Kalki 2898 AD, the film Cargo, Prateek Arora's images
+m: miniature | Where a lot of this detail comes from. ;; atomic | Somebody else's old future.
+k: indian sci fi temple spaceship desi future kolam gopuram mandala
+f: future indian
+. 50 45 Tiered ornament | Each floor repeats the one below, smaller. That is how a gopuram climbs.
+. 50 8 Yantra geometry | Petals and circles drawn like an orbit chart.
+. 50 60 Light seam | One cyan line says "engine" without changing the temple.
+. 20 93 Witnesses | Two small people in the corner. The launch is a family outing.

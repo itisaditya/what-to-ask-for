@@ -1,0 +1,299 @@
+@pixel | toys | Pixel art | 8-bit, 16-bit, retro game
+w: Every square was a decision. With so few of them your imagination has to finish the kite, and it enjoys the job.
+o: Hard square pixels | Blur them and it is a bad photo of a nice evening.
+s: 16-bit pixel art: rooftop at sunset, boy flying a kite, washing line, water tank, city behind. Hard square pixels, limited palette, dithered sky, no smooth edges, no half-size pixels.
+g: games, nostalgia, loading screens, small stories
+r: blur, gradients, mixing pixel sizes
+l: Stardew Valley, Metal Slug, Susan Kare's icons
+m: dither | Two colours only. ;; voxel | Pixels that went to the gym.
+k: retro game 8 bit 16 bit squares old video game mario sunset kite gameboy
+f: funny warm
+. 50 45 Dithered gradient | Two colours in a checker pattern pretend to be a third.
+. 35 82 Sprite | A whole boy in about 300 squares.
+. 60 33 Jaggies | A diagonal has to climb in steps. Placing them well is the craft.
+. 55 63 Limited palette | Few colours, used everywhere, so everything belongs together.
+
+@voxel | toys | Voxel art | 3D pixels, block world
+w: You want to pick it up and break a corner off. Blocks tell your hands it is a toy.
+o: The cubes | Melt them smooth and it is a soap carving.
+s: Voxel art: floating island made only of small cubes, pink tree, red-roofed house, waterfall, cow, soft sunlight, light blue sky, slightly from above.
+g: games, explainers, cute maps
+r: curves, realistic texture, tiny cubes nobody can see
+l: Minecraft, Crossy Road
+m: pixel | The same thing lying flat. ;; isometric | A camera. This is a material.
+k: minecraft blocks cubes 3d pixel island cute game lego
+f: funny clean
+. 40 22 Voxel | A pixel with depth. One cube, one colour.
+. 50 80 Floating diorama | Cut the world loose and it becomes an object on your desk.
+. 45 61 Colour variation | Slightly different greens stop the grass from looking like plastic.
+. 80 35 Stepped slope | A roof has to climb in stairs.
+
+@lowpoly | toys | Low poly | faceted 3D, polygon art
+w: Each triangle catches the light once. The scene looks folded from card, so it feels calm and a bit magical.
+o: The flat faces | Smooth the surfaces and it is cheap animation.
+s: Low poly 3D landscape: mountains, pines and a lake made of large flat triangles, one colour per face, hot air balloon, low warm sun, pink sky.
+g: games, backgrounds, travel, apps
+r: smooth shading, texture photos, tiny triangles
+l: Astroneer, early PlayStation games
+m: cubism | Facets from many viewpoints. ;; papercraft | Real layers with real shadows.
+k: triangles 3d mountains geometric polygon lake game origami simple 3d landscape
+f: calm clean
+. 62 32 Facet | One triangle, one tone. No blending across the edge.
+. 85 12 Faceted cloud | Even soft things obey the rule.
+. 50 80 Reflection by face | Each water triangle picks one thing to mirror.
+. 27 28 Silhouette | Corners show on the outline. That is how you know the count is low.
+
+@isometric | toys | Isometric | 2.5D, cutaway room
+w: You get the whole room at once and nothing is hidden. It turns you into someone playing with a dollhouse.
+o: No vanishing point | Use a normal camera and the near things get fat and block the rest.
+s: Isometric cutaway room: two walls and a floor seen from a corner, parallel edges that never meet, small well-made furniture, warm evening light, one sleeping cat.
+g: explainers, games, maps, showing a process
+r: perspective, objects cut by the frame
+l: SimCity 2000, The Sims, eBoy
+m: impossible | Abuses this camera. ;; voxel | A material that likes this camera.
+k: room cutaway 3d cute small house game sims map diagram from above corner
+f: clean warm
+. 50 12 Parallel projection | Lines stay parallel, so near and far are the same size.
+. 92 62 Cutaway | Two walls removed. Nobody asks where they went.
+. 40 45 Storytelling props | A cat, records, one slipper. You already know who lives here.
+. 50 80 30 degree axis | Both floor edges rise at the same angle. Everything snaps to them.
+
+@cel | toys | Cel shading | anime look, toon shading
+w: Light gets two choices, lit or not lit. Everything reads in a split second, so it is made for running.
+o: The hard shadow edge | Blend the shadow and he becomes a plastic toy under a lamp.
+s: Anime cel shading: cheerful robot running with a stack of steel tiffins on his head, two flat tones per colour with a hard edge, dark outlines, white shine spots, big clouds, blue sky, speed lines.
+g: action, mascots, games, explainers with energy
+r: soft gradients, realistic skin
+l: The Wind Waker, Jet Set Radio, most TV anime
+m: popart | Outlines and dots, less motion. ;; flat | No shadows at all.
+k: anime cartoon robot outline toon shading comic game running cute japanese animation
+f: loud funny
+. 62 70 Two-tone shading | One light colour, one dark colour, one hard line between.
+. 45 33 Ink outline | Thicker outside, thinner inside.
+. 46 62 Specular shape | Shine drawn as a solid spot.
+. 75 25 Speed lines | Straight streaks. The clouds stand still and he does not.
+
+@clay | toys | Claymation | stop-motion, plasticine
+w: You can see the thumb that made him. A thing made by hand gets sympathy before it does anything.
+o: The thumbprints | Polish him and he is a bath toy.
+s: Claymation character: fat worried pigeon in a knitted-looking scarf, visible thumbprints and lumps, matt plasticine colours, real tiny set, soft studio light, shallow focus.
+g: characters, comedy, food, children
+r: shine, perfect symmetry, thin parts
+l: Wallace & Gromit, Shaun the Sheep
+m: voxel | Toys without hands. ;; papercraft | Handmade with a knife.
+k: wallace gromit plasticine stop motion cute bird 3d handmade play doh character
+f: funny handmade
+. 20 90 Fingerprints | Proof of a person. Never remove them.
+. 48 30 Asymmetry | One eye sits lower. That is where the worry comes from.
+. 58 45 Simple parts | Balls and rolls pressed together.
+. 50 10 Seamless backdrop | Paper curved behind the set, so there is no corner.
+
+@papercraft | toys | Cut paper | layered paper, paper theatre
+w: The shadows tell you there is space between the sheets, so a flat page gets a stage inside it.
+o: The shadows | Turn them off and it is a flat sticker.
+s: Layered cut-paper art: whale under a small red boat, seen through rings of blue card, each layer casting a soft shadow on the next, visible paper grain, light in the middle and dark at the edges.
+g: children's books, window displays, greetings
+r: outlines, gradients inside a shape
+l: Tearaway, Lotte Reiniger's silhouettes, pop-up books
+m: flat | The same shapes with no air between. ;; collage | Mixed paper, wilder company.
+k: paper cut layers whale boat shadow box kids book origami craft 3d paper
+f: handmade calm
+. 12 55 Cast shadow | Darker and softer means further apart.
+. 50 8 Layered frame | Rings of card pull you in like a tunnel.
+. 40 20 Paper grain | Fibre in the surface. It tells you what it is made of.
+. 60 30 Light at the back | The brightest sheet is the last one. You look through to it.
+
+@dither | toys | 1-bit dither | dithered, MacPaint look
+w: There are only two colours here. The grey you see is being made in your own head.
+o: The scattered dots | Use a plain cut-off and half the picture disappears.
+s: 1-bit dithered image: lighthouse at night with one beam, only two colours (ink and cream), all shading from scattered square dots, visible pixels, slightly old-computer feeling.
+g: moody websites, posters, mystery games
+r: a third colour, smooth grey, tiny output size
+l: Return of the Obra Dinn, MacPaint
+m: pixel | Many colours, placed by hand. ;; engraving | The same trick with lines.
+k: black and white dots pixel old mac computer newspaper texture retro obra dinn grain
+f: old dark
+. 20 35 Error diffusion | Each dot passes its mistake to its neighbours. Very human.
+. 70 30 Hard light shape | Pure cream with no dots. That is why the beam looks bright.
+. 30 92 Density | Closer dots look lighter. That is the whole system.
+. 66 45 Two-colour palette | Ink and paper. Choose them well, there is nothing else.
+
+@skeuo | screens | Skeuomorphism | realistic interface, leather and metal
+w: It looks like a thing you already own, so nobody has to teach you. You see a knob, you turn it.
+o: Real materials | Take the metal and shadows away and you get grey circles that could be anything.
+s: Skeuomorphic music player: brushed metal body, wood behind, cassette in a glass window, VU meters, real-looking knobs and raised buttons with a pressed state. One light from above.
+g: audio tools, toys, teaching beginners
+r: materials that mean nothing, two light directions
+l: the first iPhones, Winamp skins, audio plug-ins
+m: neumorph | Its ghost. ;; cassette | The film version.
+k: realistic buttons metal wood leather old iphone knobs real looking interface cassette player
+f: old warm
+. 20 69 Affordance | A shape that tells your hand what to do.
+. 38 85 Pressed state | This one sits lower. You can see it is on.
+. 35 30 Material cue | Glass shine, metal grain, paper label. Each says what it is.
+. 33 53 Analogue readout | A needle shows "a bit too loud" better than a number.
+
+@aero | screens | Frutiger Aero | Web 2.0 gloss, Vista look
+w: Everything is wet, clean and near a lawn. It told nervous people that computers were friendly.
+o: Gloss and grass | Remove them and it is a tax form.
+s: Frutiger Aero music player, around 2007: glossy glass panel, jelly buttons with a white highlight, sky and grass behind, soap bubbles, lens blur, rounded humanist type, reflection under the cover.
+g: nostalgia, wellness jokes, water, eco brands
+r: flat colour, dark mode, sharp corners
+l: Windows Vista and 7, the Nintendo Wii
+m: glass | Took the blur, left the lawn. ;; y2k | Before it: more chrome, less nature.
+k: windows vista 7 glossy green blue grass bubbles 2000s shiny buttons old internet nature tech
+f: old dreamy
+. 50 74 Gloss highlight | A pale half-moon on top. It makes anything look like a sweet.
+. 50 93 Nature as wallpaper | Grass and sky mean "this machine is safe".
+. 50 52 Reflection | A faint mirror under the cover. It was everywhere in 2007.
+. 92 33 Bokeh and bubbles | Soft circles of light. They carry no information and much hope.
+
+@flat | screens | Flat design | flat UI, no-depth design
+w: No shine, no shadow, only colour and shape. It loads fast in the browser and in your head.
+o: No depth at all | Add shadows and gradients and it turns into a free icon pack.
+s: Flat design music player: solid colours only, no shadows, no gradients, no outlines, simple geometric illustration, one bold friendly sans-serif, large clear buttons.
+g: apps, explainers, icons, signs
+r: shadows, texture, buttons that look like labels
+l: iOS 7, Windows Phone, airport signs
+m: travel | The printed ancestor. ;; neumorph | Panicked and put shadows back.
+k: simple icons solid colours no shadow app illustration modern minimal vector
+f: clean calm
+. 35 12 Simplified illustration | The door in eight shapes. Nothing more was needed.
+. 50 60 Colour blocking | Areas are separated by colour, so no lines are needed.
+. 50 86 Colour as signal | Coral means "this is the main button".
+. 38 48 Flat shadow shape | A darker orange wedge. It is a shape that plays a shadow.
+
+@neumorph | screens | Neumorphism | soft UI
+w: The buttons look pushed out of the wall itself. Beautiful for a minute, then you cannot find the button.
+o: Two shadows, one light and one dark | Remove them and the buttons vanish into the background.
+s: Neumorphic music player: everything the same pale grey-blue as the background, shapes pushed out or pressed in by one white and one grey soft shadow, one blue accent for the active control.
+g: one calm screen, smart-home toys, mock-ups
+r: text-heavy screens, people with weak eyesight, bright sun
+l: Alexander Plyuto's Dribbble shot that started it
+m: skeuo | Real materials. This has one, and it is nobody's. ;; glass | Separates layers much better.
+k: soft buttons white grey shadows embossed pale ui raised smooth plastic
+f: clean calm
+. 50 86 Extruded button | Light from the top left, shadow at the bottom right.
+. 28 70 Inset track | The same trick inside out, so it looks carved.
+. 50 64 Low contrast | Pale on pale. This is where it fails real people.
+. 50 84 Single accent | One blue icon does the job the shadows cannot.
+
+@glass | screens | Glassmorphism | frosted glass, translucent UI
+w: You see that something is behind the panel without seeing what. So you know where you are and you can still read.
+o: The blur | Make the panel clear and the text drowns in the background.
+s: Glassmorphism music player: frosted translucent card over bright blurred colour shapes, thin light border, soft shadow, white text, solid white play button.
+g: overlays, players, weather, widgets
+r: plain backgrounds, long text, five layers
+l: macOS, iOS control centre, Windows 11
+m: aero | The glossy parent. ;; neumorph | Depth without layers.
+k: frosted glass blur transparent card apple ios colourful background modern ui
+f: clean dreamy
+. 92 45 Background blur | Colour comes through, detail does not.
+. 12 30 Light edge | One thin bright border so the pane has a rim.
+. 50 84 Solid primary action | The main button is not glass. It has to win.
+. 50 10 Layering | Front, middle, back. Blur tells you the order.
+
+@neobrutalism | screens | Neobrutalism | thick border UI, Gumroad look
+w: It looks like stickers with a temper. Every button is so obvious that nobody can miss it, and it knows it is being rude.
+o: Thick borders, hard shadows | Thin them out and it is a normal pastel app.
+s: Neobrutalist music player: 4px black borders, solid black offset shadows with no blur, flat loud colours (lilac, yellow, coral, sky), heavy grotesque type, square corners, shouty button text.
+g: indie tools, portfolios, young brands
+r: gradients, soft shadows, banks
+l: Gumroad, many indie software sites
+m: brutalist | Undressed. This one dressed up. ;; memphis | Where the outlines partied first.
+k: thick black border bold colourful website buttons gumroad chunky cartoon ui
+f: loud funny
+. 66 50 Hard shadow | Solid, black, moved down and right. No blur ever.
+. 90 70 Heavy outline | Every box shouts where it ends.
+. 50 94 Loud label | "PAUSE!" The button has a personality.
+. 50 62 Clashing flats | Colours at full volume, separated by black.
+
+@brutalist | screens | Web brutalism | raw HTML, undesigned
+w: It shows you the bones. No charm, so you assume it is not lying.
+o: Raw defaults | Round it, centre it, add a gradient, and it looks like every other app.
+s: Brutalist web page for a song: default browser styles, Times, blue underlined links, black rules, visible table, system buttons, file names and sizes shown honestly, no styling apart from one huge headline.
+g: archives, artists, manifestos, jokes
+r: icons, rounded corners, marketing words
+l: Craigslist, brutalistwebsites.com
+m: neobrutalism | The cheerful child. ;; swiss | Honest and ironed.
+k: plain html ugly website blue links times new roman raw simple old internet craigslist
+f: old cold
+. 18 4 Breadcrumb | Where you are, written as a path.
+. 30 16 System type | The font that was already there. Choosing it is the statement.
+. 22 67 Default controls | Buttons the browser drew.
+. 58 56 Honest detail | File size, play count. Facts as decoration.
+
+@bento | screens | Bento grid | card grid, bento UI
+w: One idea per box, and the big box is the important one. You can scan it like a lunch tray.
+o: The boxes | Pour everything into one list and nothing is more important than anything else.
+s: Bento grid music dashboard: rounded tiles of different sizes on a tight grid, one idea per tile, biggest tile for the cover, one orange tile for the main action, equal gaps everywhere.
+g: feature pages, dashboards, portfolios
+r: equal tiles, long text, uneven gaps
+l: Apple's product pages, a Japanese lunch box
+m: darktool | Packs far more in. ;; destijl | The painting it secretly wants to be.
+k: cards tiles grid apple boxes dashboard rounded rectangles layout widgets
+f: clean warm
+. 30 25 Hero tile | Biggest box, biggest idea.
+. 81 37 Single fact | One number and no chart.
+. 65 50 Constant gap | The same gap everywhere. That is what holds it together.
+. 81 14 Colour weight | One loud tile. It can be small because it is orange.
+
+@darktool | screens | Dark pro tool | dense UI, power-user interface
+w: Everything is close at hand and nothing is asking for attention. After a week your fingers know it.
+o: One accent on grey | Give every column its own colour and it is a Christmas tree.
+s: Dark pro tool interface: near-black background, hairline dividers, small dense rows, three greys for text, exactly one violet accent for what is active, visible keyboard shortcuts, monospaced numbers.
+g: editors, dashboards, anything used eight hours a day
+r: big empty spaces, five colours, hidden shortcuts
+l: Linear, VS Code, Ableton Live
+m: hud | The cinema version, for looking only. ;; terminal | Even denser, no mouse.
+k: dark mode dashboard linear code editor list table keyboard shortcuts software professional
+f: dark clean
+. 40 57 Active row | A slightly lighter grey and a thin violet edge. Enough.
+. 75 36 Visible shortcuts | The screen teaches you to stop using the mouse.
+. 88 57 Tabular numbers | Every digit is the same width, so columns line up.
+. 65 24 Information density | Much on one screen, because the user is not a guest.
+
+@win95 | screens | Windows 95 | retro OS, 90s computer
+w: Grey boxes, honest buttons and an error that blames nobody. It is funny because it was once serious.
+o: The bevelled edges | Remove the light and dark borders and the buttons sink into the grey.
+s: Windows 95 style music player: grey bevelled windows, navy title bar with three square buttons, pixel font, sunken screen with green digits, teal desktop, taskbar, one absurd error box.
+g: jokes, throwbacks, portfolios with humour
+r: smooth shadows, big type, rounded corners
+l: Windows 95, Winamp
+m: vaporwave | Uses these boxes as furniture. ;; skeuo | Rounder, richer, later.
+k: old windows computer grey buttons 90s error message retro desktop teal xp
+f: old funny
+. 93 62 Bevel | Light on two sides, dark on two. Four lines make a button.
+. 35 88 Default button | The extra black border means "press Enter for this one".
+. 68 20 Sunken panel | The same bevel reversed, so it looks like a hole.
+. 22 78 Microcopy | Small words on a screen. "Cry" does a lot here.
+
+@terminal | screens | Terminal UI | TUI, command line look
+w: Only letters, and letters can draw a door. It feels like talking to the machine without the receptionist.
+o: The equal-width grid | Use a normal font and every box and picture falls apart.
+s: Terminal music player: one amber colour on black, monospaced type only, box-drawing characters for frames, ASCII art cover, block characters for progress, key hints at the bottom, faint scan lines.
+g: developer tools, hacker jokes, focus
+r: images, icons, a second font
+l: htop, vim, Norton Commander
+m: cassette | The whole desk around this screen. ;; darktool | The same people, with a mouse.
+k: hacker screen command line code green amber text ascii console matrix typing
+f: old dark
+. 50 35 ASCII art | Characters chosen by how dark they look.
+. 5 67 Box drawing | Lines that are really letters, made to join up.
+. 40 76 Block progress | Full, half and empty blocks. No graphics needed.
+. 45 94 Key hints | The whole manual fits in one line.
+
+@editorial | screens | Editorial layout | magazine style
+w: One word is enormous and the rest whispers. You read in the order somebody planned for you.
+o: The size contrast | Make it all one size and it is a school essay.
+s: Editorial magazine layout for a music player: huge high-contrast serif title overlapping a photo, small italic details, thin rules, drop cap, two uneven columns, one red accent, generous margins.
+g: long reads, fashion, food, portfolios
+r: cards, icons everywhere, five font sizes that are nearly equal
+l: Vogue, Alexey Brodovitch's Harper's Bazaar
+m: swiss | Sans-serif and strict. ;; minimal | Fewer words still.
+k: magazine vogue serif big title newspaper article elegant fashion layout typography
+f: clean old
+. 25 35 Scale contrast | Display type ten times the size of the text.
+. 67 46 Overlap | The title steps on the photo and ties them together.
+. 11 54 Drop cap | A giant first letter that says "start here".
+. 50 80 Rule | Thin lines organise the page without boxes.

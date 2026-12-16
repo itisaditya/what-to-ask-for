@@ -1,0 +1,239 @@
+@nouveau | poster1 | Art Nouveau | Mucha style, whiplash line
+w: Everything grows. There is hardly a straight line in the picture, so your eye slides through it like water.
+o: The whiplash curve | Straighten the stems and the tail and it goes stiff, like a garden gate.
+s: Art Nouveau poster, around 1900: peacock and lily stems in long S-curves, a mosaic halo, one thick outline around everything, muted gold, teal and plum, lettering that grows out of the frame.
+g: perfume, tea, weddings, book covers
+r: straight lines, bright primary colours, empty corners
+l: Alphonse Mucha, Hector Guimard's Paris Métro entrances
+m: artdeco | The grandchild who discovered the ruler. ;; psychedelic | Stole the curves in 1967.
+k: flowing lines peacock vintage french poster flowers vines elegant tarot card mucha 1900
+f: old calm
+. 24 38 Whiplash line | An S-curve that snaps back at the end, like a cracked whip.
+. 62 12 Halo | A circle behind the head makes anything look holy. Even a bird.
+. 50 33 Contour line | One heavy outline outside, thin lines inside. Like stained glass.
+. 50 92 Integrated lettering | The title has its own drawn frame. It belongs to the plant.
+
+@artdeco | poster1 | Art Deco | 1920s glamour, Gatsby style
+w: Symmetry, gold and steps going up. It makes a cinema ticket feel like an inheritance.
+o: The repetition | Draw each line once and it is a plain building with a flagpole.
+s: Art Deco poster: stepped skyscraper in gold line on deep green-black, sunburst behind it, fans and parallel lines repeated many times, perfect symmetry, thin geometric lettering.
+g: hotels, cocktails, cinema, invitations
+r: curves that wander, messy texture, pastel
+l: Bombay's Marine Drive and Eros cinema, the Chrysler Building
+m: nouveau | Plants and curves, a generation earlier. ;; dieselpunk | The same years with oil on them.
+k: gatsby gold black 1920s luxury bombay geometric lines skyscraper sunburst hotel
+f: old loud
+. 50 20 Sunburst | Rays from one point. Everything in front becomes the star.
+. 35 62 Ziggurat steps | A shape that climbs in steps. Deco's favourite staircase.
+. 85 55 Fan motif | The same arc drawn five times, each inside the last.
+. 50 93 Geometric lettering | Letters built with a compass and a ruler.
+
+@constructivism | poster1 | Constructivism | Soviet poster, revolution style
+w: Diagonals look like they are falling or charging. Add red and big letters and you feel ordered about.
+o: The diagonal | Set everything upright and the revolution becomes an alarm clock advert.
+s: Constructivist poster: red, black and cream only, everything tilted on one steep diagonal, heavy block letters on bars, a halftone photo cut-out, rough ink.
+g: calls to action, launches, strikes, gyms
+r: centred layouts, soft colours, small type
+l: El Lissitzky, Alexander Rodchenko, the Stenberg brothers
+m: swiss | Calm and measured. This one shouts. ;; punk | The same energy with no committee.
+k: russian propaganda red black diagonal revolution poster bold shouting soviet
+f: loud old
+. 35 62 Dynamic diagonal | One angle for everything. Tilt is energy.
+. 62 35 Photomontage | A photo cut out and dropped into flat shapes.
+. 68 63 Reversed-out type | Light letters on a dark bar. They hit harder.
+. 20 10 Two-colour print | Red and black on paper. Cheap then, powerful forever.
+
+@bauhaus | poster1 | Bauhaus | form follows function, circle square triangle
+w: Take away everything until a person is a circle, a square and two triangles. You still see someone sitting down, and that is the lesson.
+o: Every part has a job | Scatter the same shapes and nobody is sitting anywhere.
+s: Bauhaus poster: a seated figure built only from circle, square and triangle in red, blue and yellow with black bars, lowercase geometric sans, strict alignment, cream paper.
+g: exhibitions, schools, product posters
+r: decoration, gradients, serif type
+l: Herbert Bayer, Josef Albers, the Bauhaus school in Dessau
+m: destijl | Only right angles allowed. ;; swiss | What it grew into.
+k: shapes geometric primary colours circle triangle square german school simple
+f: clean old
+. 54 27 Primary shapes | Circle, square, triangle: the alphabet of the whole school.
+. 54 61 Primary colours | Red, blue, yellow. Mixed colours stayed at home.
+. 12 45 Structural line | Black bars hold the page up, like beams.
+. 34 85 Lowercase only | Bayer argued capitals were a waste. Half the keyboard, same meaning.
+
+@destijl | poster1 | De Stijl | Mondrian style, neoplasticism
+w: Three colours, two directions, no curves. With that few rules even a cat looks like architecture.
+o: The right angle | Tilt the lines and it is broken furniture.
+s: De Stijl: only horizontal and vertical black lines of different thickness, rectangles in red, blue and yellow, lots of white and pale grey, no curves, no diagonals, off-centre balance.
+g: packaging, posters, tiles, a smart joke
+r: a single diagonal, a fourth colour, equal boxes
+l: Piet Mondrian, Gerrit Rietveld's Schröder House
+m: bauhaus | Allowed circles. ;; swiss | Kept the grid, dropped the lines.
+k: mondrian squares red blue yellow black lines boxes grid cat
+f: clean loud
+. 55 12 Asymmetrical balance | A big pale area weighs the same as a small red one.
+. 38 55 Line weight | Thick and thin lines. If they were equal it would be a window.
+. 85 14 Colour plane | Flat colour with no texture and no shading.
+. 14 55 Active white | White is a shape here too. It was chosen, the same as the red.
+
+@swiss | poster1 | Swiss Style | International Typographic Style, grid design
+w: It looks like nobody designed it. Everything sits on an invisible grid, so you trust the facts.
+o: The grid | Move each thing a little off its line and the trust goes first.
+s: Swiss style poster: one flat colour, one sans-serif typeface in two sizes, text flush left on a strict grid, and one big shape that is also the data. Nothing decorative.
+g: information, museums, data, timetables
+r: centred text, three fonts, drop shadows
+l: Josef Müller-Brockmann, Armin Hofmann, Helvetica
+m: brutalist | The same honesty without the manners. ;; minimal | Empties the page. This one organises it.
+k: helvetica grid clean poster red white minimal typography information data chart
+f: clean calm
+. 20 82 Scale contrast | One word huge, everything else small. No middle sizes.
+. 55 40 Data as image | Each bar is a day of rain. The picture is the information.
+. 8 94 Flush left | Every line starts at the same invisible edge.
+. 53 94 Shared axis | "july" lines up with a bar above it. That is the grid showing.
+
+@midcentury | poster1 | Mid-century modern | 1950s illustration, atomic age art
+w: The colour misses the line on purpose. That small mistake makes it feel drawn by someone having a good evening.
+o: The misregistration | Fill the colour exactly inside the lines and it becomes clip art.
+s: 1950s mid-century illustration: simple birds playing jazz, loose black line, flat colour shapes slipped off their outlines, blobs and starbursts behind, mustard, teal, coral and cream.
+g: cafés, jazz, recipes, children's books
+r: gradients, perfect alignment, black backgrounds
+l: Jim Flora's record covers, Charley Harper, Saul Bass
+m: memphis | Thirty years later and much louder. ;; riso | Also misses the line, because of the machine.
+k: 50s cartoon birds jazz retro illustration atomic starburst vintage cute 1950s
+f: funny old
+. 20 60 Off-register colour | Colour printed beside its line. Cheap presses did this; artists kept it.
+. 77 17 Starburst | Sticks with balls on the end. The 1950s put it on clocks and curtains.
+. 25 19 Biomorphic shape | Soft kidney blobs. A background with no corners.
+. 52 91 Bouncing baseline | Letters that refuse to stand in a row.
+
+@travel | poster1 | Vintage travel poster | screen-printed travel poster, national park style
+w: Far is pale, near is dark, and a tiny bus is in between. You are already halfway there.
+o: The value steps | Give every layer the same lightness and the mountains fall on top of each other.
+s: Vintage screen-print travel poster for Spiti: five or six flat colour layers, pale far mountains to dark foreground, small red bus, monastery on a crag, place name in big letters.
+g: places, treks, homestays, gifts
+r: photo detail, outlines, more than seven colours
+l: Roger Broders, the US National Park posters of the 1930s
+m: flat | The app-icon version. ;; lowpoly | Also simple mountains, made of triangles.
+k: mountains travel poster vintage himachal spiti himalaya bus tourism retro landscape national park
+f: calm old
+. 25 48 Value steps | Each range is one step darker as it comes closer. That makes the distance.
+. 33 30 Flat facets | Two tones per mountain: sun side and shade side.
+. 54 85 Scale cue | The bus tells you how big the mountains are.
+. 72 29 Banded sky | A gradient made of stripes, because ink cannot fade.
+
+@popart | poster2 | Pop art | comic book style, Lichtenstein dots
+w: It treats a boring moment like the end of the world. The dots say "cheap comic" and the size says "museum".
+o: The dots | Fill them in and it is a normal cartoon.
+s: Pop art comic panel: thumb hitting an alarm clock, Ben-Day dots for skin and shade, thick black outlines, red, yellow and blue, one shouting speech burst.
+g: sales, jokes, office posters, stickers
+r: soft shading, thin lines, polite wording
+l: Roy Lichtenstein, Andy Warhol
+m: punk | Cheaper paper and angrier. ;; memphis | Pattern with no story.
+k: comic book dots speech bubble bam pow lichtenstein warhol red yellow blue
+f: loud funny
+. 60 50 Ben-Day dots | Evenly spaced dots that mix into a colour from far away.
+. 36 22 Speech burst | Spikes make a sentence loud.
+. 88 92 Spot colour | One flat ink at a time, no mixing.
+. 48 42 Cropping | So close that a thumb becomes a hero.
+
+@punk | poster2 | Punk zine | ransom note style, photocopy flyer
+w: It looks like somebody made it in ten minutes because they could not wait. You believe people in a hurry.
+o: The photocopier | Clean it up and it is a nice cat on a white page.
+s: Punk zine flyer: photocopied high-contrast cat, torn edges and tape, ransom-note letters cut from different magazines, hot pink and black, staples, ink blots, marker scrawl.
+g: gigs, protests, small brands with opinions
+r: alignment, tasteful fonts, gradients
+l: Jamie Reid's Sex Pistols covers, the zine Sniffin' Glue
+m: grunge | Sadder and more artistic. ;; collage | Also cut paper, but patient.
+k: zine ransom note cut out letters photocopy rebel rock pink black rough diy
+f: loud handmade
+. 60 11 Ransom-note type | Every letter from a different headline.
+. 48 48 High-contrast halftone | A photocopy of a photocopy. Grey dies first.
+. 90 19 Visible tape | Showing the tape shows the hand.
+. 88 72 Handwriting | The one line that matters got written in marker.
+
+@memphis | poster2 | Memphis design | 80s pattern, Memphis Milano
+w: Every surface has its own pattern and none of them asked permission. It is furniture that laughs at furniture.
+o: The clashing patterns | Paint the same shapes plain and it is a nursery.
+s: Memphis design, 1980s: a stack of simple shapes, each with a different loud pattern (squiggles, dots, stripes, checks), thick black outlines, pink, teal, yellow and blue, zigzag steam.
+g: parties, sweets, kids, retro sales
+r: one texture only, wood, good taste
+l: Ettore Sottsass, Nathalie Du Pasquier
+m: midcentury | The polite parent. ;; neobrutalism | Took the outlines and made apps.
+k: 80s pattern squiggles shapes colourful zigzag saved by the bell retro geometric fun
+f: loud funny
+. 82 48 Squiggle pattern | Little worms everywhere. The trademark of the group.
+. 26 68 Pattern clash | Neighbours never match. That is the rule.
+. 27 38 Functional joke | A lamp stand that is a wave. It still holds the lamp.
+. 70 11 Primitive shapes | Circle, square, half circle. The shapes are calm so the patterns can scream.
+
+@grunge | poster2 | Grunge | 90s grunge, distressed type
+w: It looks found, not made. You have to rub the dirt off to read it, and by then you are interested.
+o: The damage | Repair the letters and it is a photo of shoes with a caption.
+s: 90s grunge poster: worn letters in mixed sizes overlapping and falling off the page, rust, olive and bone colours, scratches, burnt edges, sneakers hanging from a phone wire.
+g: bands, skate, honest bad moods
+r: clean vectors, bright colours, perfect spacing
+l: David Carson's Ray Gun magazine
+m: punk | Angry and fast. This one is tired. ;; wasteland | The same dirt with a horizon.
+k: 90s dirty scratched text distressed nirvana rough texture band poster broken letters
+f: dark old
+. 40 78 Distressed type | Letters with bites taken out of them.
+. 60 92 Broken word | "fixed" falls into three pieces. The form does what the word says.
+. 14 43 Overprinting | Text on top of text. Nobody needs to read all of it.
+. 4 20 Burnt edge | Dark torn borders make the picture feel handled.
+
+@collage | poster2 | Collage | cut and paste, photomontage
+w: The scissors are the argument. Two pictures that never met now have to explain each other.
+o: The cut edges | Blend the edges and it is a confusing dream with no author.
+s: Paper collage: giant moon with a human eye, old black-and-white mountains, a colour peacock and a small building, all with white scissor-cut edges and real shadows, torn coloured paper behind, a postage stamp.
+g: essays, posters, opinion, playlists
+r: soft blending, matching styles
+l: Hannah Höch, Terry Gilliam's Monty Python animations
+m: surreal | Painted smoothly, no scissors. ;; papercraft | One material, stacked neatly.
+k: cut out paper scissors magazine eye moon vintage torn paper mixed media scrapbook
+f: handmade dreamy
+. 46 34 Juxtaposition | Eye plus moon. Neither says anything alone.
+. 22 60 Cut edge | A white paper rim. It proves hands were here.
+. 80 15 Torn edge | Tearing is louder than cutting.
+. 76 78 Scale jump | A building smaller than a bird. Collage never apologises.
+
+@riso | poster2 | Risograph | riso print, overprint
+w: Three inks make seven colours because the inks are see-through. It looks cheap and alive, like a good street snack.
+o: The overlapping inks | Make the inks solid and you lose every mixed colour.
+s: Risograph print: only pink, yellow and blue ink, see-through and overlapping to make orange and green, grain, halftone shadows, plates slightly misaligned, uncoated cream paper.
+g: posters, zines, menus, gig art
+r: black ink only, perfect alignment, photo realism
+l: any risograph print fair; the machine is from Riso in Japan
+m: midcentury | The mistake was an artist's. Here it is a machine's. ;; popart | Dots without transparency.
+k: grainy print pink blue yellow mango fruit poster overlapping colours texture screen print
+f: handmade warm
+. 70 42 Overprint | Pink over yellow gives orange. No orange ink was bought.
+. 88 33 Misregistration | The pink plate slipped. Nobody can fake this charm by hand.
+. 38 62 Halftone shade | Bigger dots, darker side.
+. 60 13 Spot ink | A fluorescent pink your screen can only dream about.
+
+@maximal | poster2 | Maximalism | more is more
+w: There is something in every corner, so you stay. It should be chaos, and one repeated pink stops it.
+o: One colour that repeats | Give every object its own colour and it turns into a jumble sale.
+s: Maximalist room: pattern on every surface, flowered wallpaper, striped sofa, crowded picture wall, leopard, fringes. Tie it together by repeating one coral pink in at least five places.
+g: interiors, festive things, fashion, hotels
+r: empty walls, beige, stopping halfway
+l: Iris Apfel, Sabyasachi's shops
+m: minimal | The other end of the rope. ;; memphis | Loud patterns, few objects.
+k: busy pattern colourful room lots of things flowers leopard wallpaper rich crowded eclectic
+f: loud warm
+. 50 69 Colour thread | Coral in the sofa, the flowers and the lamp. It sews the room together.
+. 50 32 Horror vacui | Fear of empty space. Here it is a hobby.
+. 52 50 Calm spot | The cat looks straight at you. Everyone needs one place to land.
+. 50 17 Salon hang | Pictures of different sizes hung close together.
+
+@minimal | poster2 | Minimalism | negative space, less but better
+w: With nothing else to look at, one small fish becomes important. Emptiness is a spotlight with no lamp.
+o: The empty space | Fill it and the fish becomes one of thirty.
+s: Minimalist poster: a huge empty off-white page, one thin horizontal line, one small orange fish below it and off-centre. No text. No second idea.
+g: luxury, calm, one clear thought
+r: a second fish, a logo in the corner
+l: Dieter Rams, Muji, Kenya Hara
+m: swiss | Organises a lot. This one refuses. ;; inkwash | Found the same trick a thousand years ago.
+k: simple empty white space clean one object less apple muji fish quiet
+f: calm clean
+. 50 25 Negative space | The empty part. It is doing most of the work.
+. 71 66 Single focal point | One colour, one shape, nowhere else to look.
+. 40 61 Horizon line | One line turns a blank page into water.
+. 68 60 Tiny event | The line lifts slightly above the fish. You only see it because nothing else moves.

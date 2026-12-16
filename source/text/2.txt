@@ -1,0 +1,239 @@
+@surreal | strange | Surrealism | dream logic, Dalí style
+w: Everything is painted carefully and normally except for one impossible fact. Your brain keeps going back to fix it.
+o: One impossible thing | Let the door open onto the same desert and nothing is wrong. Nothing is interesting either.
+s: Surrealist painting: calm empty desert, long shadows, one door standing alone that opens onto a night sea. Painted realistically, with exactly one impossible thing.
+g: album covers, book covers, strange ads
+r: five impossible things at once
+l: Salvador Dalí, René Magritte, Giorgio de Chirico
+m: dreamcore | Cheaper, younger and filmed badly. ;; impossible | There the geometry breaks. Here the meaning does.
+k: weird dream door in desert dali strange impossible cloud chair imagination
+f: dreamy calm
+. 34 52 Juxtaposition | Two things that do not belong, placed side by side with a straight face.
+. 60 82 Long shadow | Low sun stretches time. It always feels like late afternoon.
+. 69 41 Scale and gravity shift | A cloud small enough to sit on a chair.
+. 85 55 Empty horizon | No clues about where you are, so you supply them.
+
+@psychedelic | strange | Psychedelic poster | 1967 San Francisco, melted lettering
+w: The lettering makes you work. The extra ten seconds you spend reading it are ten seconds you did not spend on another poster.
+o: The fighting colours | Calm the colours down and the waves stop moving.
+s: 1967 psychedelic rock poster: lettering melted to fill its whole shape, wavy hair that fills the page, pure clashing colours of equal brightness, thick outlines.
+g: gigs, records, parties with a theme
+r: white space, neat fonts, beige
+l: Wes Wilson, Victor Moscoso, Fillmore posters
+m: nouveau | The grandmother. The curves came from there. ;; blacklight | The version made for a dark room.
+k: 60s hippie poster wavy letters colourful trippy groovy rock concert swirly
+f: loud old
+. 50 85 Lettering as shape | Letters swell until they fill the box, like dough in a tin.
+. 40 25 Vibrating colours | Opposite hues of equal brightness. The border seems to shake.
+. 80 45 Contour echo | The outline of the face repeats outward like ripples.
+. 40 55 Calm centre | One flat quiet face, so all that noise has a home.
+
+@liminal | strange | Liminal space | backrooms, poolrooms
+w: A place made for people with no people in it. You feel you are late for something, or early.
+o: The emptiness | Add a pool toy and a swimmer and the dread leaves at once.
+s: Liminal space photo: empty tiled pool hall with shallow still water, endless identical pillars, flat fluorescent light, no people, no windows, slightly grainy.
+g: quiet horror, ambient music, 3 a.m. thoughts
+r: people, plants, a clear exit
+l: the Backrooms, Severance's corridors
+m: onepoint | The same corridor with a person in charge of it. ;; analog | There something is in the corridor.
+k: empty pool room backrooms weird empty place tiles corridor creepy nobody abandoned mall
+f: scary cold
+. 50 17 Flat artificial light | No sun, so no time. It could be 4 in either direction.
+. 50 50 Repetition | The same bay again and again. Your map of the place fails.
+. 50 88 Still water | A mirror with no one in it.
+. 14 45 Occlusion | Pillars hide things. Nothing is there. You still check.
+
+@dreamcore | strange | Dreamcore | weirdcore, lost childhood web
+w: It looks like a photo from your own childhood that you do not remember taking. The bad quality makes it feel true.
+o: The bad quality | Clean it up and it is a red staircase in a field.
+s: Dreamcore: low-resolution early-2000s photo, over-bright grass and pink sky, staircase to nowhere, floating eyes, a caption in a default serif font, JPEG damage.
+g: nostalgia, short captions, odd music
+r: sharp resolution, good typography
+l: early digital camera photos, weirdcore Tumblr
+m: liminal | Same loneliness without the eyes. ;; surreal | The oil-painted ancestor.
+k: weirdcore old photo eyes in sky stairs nostalgic 2000s low quality strange childhood
+f: dreamy scary
+. 30 22 Uncanny element | Eyes where a sky should mind its own business.
+. 50 60 Path to nowhere | Stairs ask you to climb. There is nothing up there.
+. 80 5 Timestamp | Orange digits say "somebody filmed this". It becomes evidence.
+. 60 90 Compression artefacts | Blocky JPEG squares. Damage that works as memory.
+
+@opart | strange | Op art | optical illusion art
+w: Nothing is moving. Your eyes are. The squares change size in steps and your brain insists on calling it a ball.
+o: The changing size | Keep every square equal and it is a kitchen floor.
+s: Op art: pure black and white checkerboard distorted so it bulges into two spheres. No shading, no grey, no outlines.
+g: patterns, fashion, record sleeves
+r: colour, shading, anything people must look at for long
+l: Bridget Riley, Victor Vasarely
+m: acid | Took this trick to a rave. ;; memphis | Patterns for fun, with no illusion.
+k: illusion black and white pattern checkerboard moving eyes optical hypnotic
+f: loud clean
+. 35 35 Bulge | Squares get bigger in the middle and thinner at the rim.
+. 71 60 Implied edge | No line is drawn here. The change in pattern makes one.
+. 90 20 Figure and ground | Black on white or white on black? Both, so it flickers.
+. 70 80 Flow of size | Scale changing step by step: the only tool used.
+
+@glitch | strange | Glitch art | datamosh, broken file
+w: Something you trusted just failed. A clean picture with three seconds of damage is scarier than a whole monster.
+o: The damage | Repair the file and it is a nice photo of an eye.
+s: Glitch art: one close-up eye, red and blue channels split sideways, pixel sorting streaks, displaced blocks of raw colour, scan lines. Keep the pupil readable.
+g: tech, anxiety, music videos, error pages
+r: damage everywhere, so nothing is left to break
+l: Rosa Menkman, datamoshed music videos
+m: analog | Broken tape. This is a broken file. ;; acid | Warped by choice.
+k: broken screen error corrupted pixels rgb split digital distortion
+f: loud cold
+. 30 47 Channel shift | Red, green and blue slide apart. Every screen hides these three.
+. 60 12 Macroblocks | Big flat squares where the video lost its mind.
+. 70 25 Pixel sorting | Pixels lined up by brightness, so they melt sideways.
+. 50 50 Anchor | The pupil survives. Keep one thing readable or it is only noise.
+
+@analog | strange | Analog horror | found footage, VHS horror
+w: Bad picture, official voice. The tape looks like evidence and the caption knows something it will not explain.
+o: The bad tape | Play it on a clean camera and it is a school corridor at night.
+s: Analog horror VHS frame: dark corridor, tall wrong figure in a lit doorway, tracking noise, REC and timestamp, broadcast apology text in Hindi and English.
+g: short horror, mystery series, pranks that go too far
+r: HD, showing the face, jump-scare fonts
+l: Local 58, The Mandela Catalogue
+m: liminal | Nothing is there. That is the difference. ;; glitch | Digital damage, no ghost.
+k: vhs horror found footage corridor creepy tape old video static rec ghost
+f: scary old
+. 50 49 Wrong proportions | Too tall, too thin. You notice before you know why.
+. 50 34 Tracking error | The band of noise an old tape makes when it slips.
+. 50 70 Official tone | "Sorry for the interruption." Politeness is the scary part.
+. 12 88 Timestamp | Date and time turn fiction into a police file.
+
+@impossible | strange | Impossible geometry | Penrose shapes, Escher style
+w: Each corner is correct. The whole thing cannot exist. You check it again, and that is how it keeps you.
+o: The exact camera angle | Move the camera a little and you see the gap. The building was never joined.
+s: Impossible object: Penrose triangle building in flat pastel isometric, no vanishing point, each side one flat colour, a tiny figure walking a path that cannot close.
+g: puzzle games, maths, ideas that loop
+r: perspective, realistic shadows
+l: M. C. Escher, the Penrose triangle, Monument Valley
+m: isometric | The same camera, used honestly. ;; surreal | Impossible meaning instead of impossible shape.
+k: illusion triangle escher impossible building maze stairs monument valley
+f: dreamy clean
+. 72 22 False joint | Two ends that only touch from where you stand.
+. 30 50 Isometric view | Far things stay the same size, so your brain loses its depth clues.
+. 60 30 Three-tone shading | Top, left and right each get one flat colour. Enough for solid.
+. 54 43 Scale figure | A person on the path makes you try to walk it.
+
+@symmetry | film | Symmetrical framing | planimetric shot, dead-centre composition
+w: Everything straight on and in the middle looks like a dollhouse. It is so controlled that small sadness becomes funny.
+o: Being dead centre | Turn the camera a little and it is a holiday photo of a station.
+s: Perfectly symmetrical flat frontal shot: pastel station building dead centre, one man exactly in the middle, matching lamps, trees and benches on both sides, chapter title on top.
+g: deadpan comedy, title cards, shop fronts
+r: tilt, wide lenses, two things in the centre
+l: Wes Anderson's films, Yasujiro Ozu
+m: onepoint | Also centred, but it pulls you in. This keeps you out. ;; artdeco | Symmetry that shows off.
+k: wes anderson pastel centre symmetrical cute building pink straight
+f: funny clean
+. 50 70 Central axis | Fold the picture down the middle and it matches.
+. 50 47 Planimetric framing | Camera flat to the wall, so depth turns into layers.
+. 16 78 Mirrored pair | Every object has a twin across the line.
+. 72 59 Limited palette | Pink, mint, mustard. Nothing else is allowed on set.
+
+@onepoint | film | One-point perspective | Kubrick shot, vanishing point
+w: Every line points at one spot, so you get pulled down the corridor whether you like it or not.
+o: The centred camera | Step sideways and the pull disappears. Now it is a hotel review.
+s: One-point perspective corridor: camera exactly centred, all lines meeting at one point, loud repeating carpet, identical doors, one small dark figure at the end.
+g: tension, reveals, corridors of any kind
+r: an off-centre camera, curved walls
+l: Stanley Kubrick's films
+m: symmetry | Flat and funny. This one has a throat. ;; liminal | The same lines with nobody at the end.
+k: corridor hotel hallway kubrick shining creepy symmetrical tunnel perspective
+f: scary clean
+. 50 48 Vanishing point | Where parallel lines meet. Put your subject here and nobody misses it.
+. 25 25 Leading lines | Edges that work as arrows.
+. 50 85 Repeating pattern | Each fan is smaller than the last. That is how you feel distance.
+. 27 52 Rhythm | Door, gap, door, gap. A beat you can see.
+
+@tealorange | film | Teal and orange | blockbuster grade
+w: Skin and fire are orange, night is blue, and those two sit opposite each other on the colour wheel. People jump off the screen.
+o: The colour split | Take the grade off and the night is grey and the tent is just a tent.
+s: Teal and orange grade: deep teal night sky and mountains, one warm campfire lighting a tent, a rider and a motorcycle. Warm only where the fire reaches.
+g: adventure, travel films, trailers
+r: a third strong colour, green subjects
+l: Mad Max: Fury Road, most film posters since 2005
+m: golden | Warm everywhere. ;; neonnoir | Many lights instead of two.
+k: movie colour grading blue orange camping night fire cinematic travel
+f: warm cold
+. 45 35 Cool field | One colour does all the background work.
+. 57 79 Warm source | The fire is the only lamp, and it decides who matters.
+. 26 75 Complementary contrast | Opposites on the wheel make each other louder.
+. 78 70 Falloff | Light gets weaker quickly with distance. The far wheel is almost gone.
+
+@bleach | film | Bleach bypass | silver retention, desaturated grit
+w: The colour drains out and the contrast goes up. Everything feels wet, cold and true.
+o: The drained colour | Put the colour back and she is a tourist on a green bridge.
+s: Bleach bypass look: almost no colour, crushed blacks, burnt-out whites, heavy grain, rain on a steel bridge, one figure walking towards headlights.
+g: war, crime, serious sport
+r: food, children, sunny things
+l: Se7en, Saving Private Ryan
+m: noir | Fully black and white, with a hat. ;; wasteland | Also harsh, but hot.
+k: desaturated gritty war film rain grey bridge cold washed out movie colour
+f: dark cold
+. 47 56 Blown highlights | White with no detail left. It hurts slightly, on purpose.
+. 28 75 Crushed blacks | Shadows pushed to pure black.
+. 72 70 Film grain | Visible speckle. It says "real camera, bad day".
+. 60 25 Leading structure | Girders form a tunnel and aim you at the car.
+
+@giallo | film | Giallo lighting | coloured gels, Suspiria lighting
+w: Nobody's corridor is this red. The light comes from a feeling and no lamp explains it, so you stop trusting the room.
+o: The coloured light | Use white light and it is an empty corridor with a mannequin.
+s: Giallo horror lighting: pure red, blue and green light from no visible source, checkerboard floor, arches inside arches, one still mannequin at the end, deep black shadows.
+g: stylish horror, fashion, music videos
+r: white light, realism, skin tones
+l: Suspiria (1977), Blood and Black Lace
+m: neonnoir | Coloured light with a visible reason. ;; onepoint | Calm and white-lit dread.
+k: red light horror coloured lights blue red corridor suspiria scary mannequin
+f: scary loud
+. 10 45 Unmotivated light | No lamp could do this. The film is telling you how to feel.
+. 48 58 Colour separation | Red room, green room. You know exactly where not to go.
+. 50 80 Checkerboard | High contrast underfoot makes the floor unsafe.
+. 40 30 Frame within a frame | Arches inside arches squeeze the figure.
+
+@golden | film | Golden hour | magic hour, backlit
+w: Low sun flatters everybody. It also lasts half an hour, so every golden picture is slightly about time running out.
+o: The low sun | At noon the same field and the same child are just a Tuesday.
+s: Golden hour, camera facing the low sun: child flying a kite in a wheat field, everything backlit with glowing edges, dust in the air, soft lens flare, warm haze.
+g: family, weddings, memory, farming
+r: flash, noon shadows, cold colours
+l: Days of Heaven, every good wedding photographer
+m: chiaro | One light in a dark room. ;; amber | Warm from grading, with no sun at all.
+k: sunset field wheat kite childhood warm backlight nostalgic sun flare
+f: warm calm
+. 65 42 Contre-jour | Shooting into the light. Risky, and worth it.
+. 47 55 Rim light | The sun draws a thin gold line around her.
+. 25 75 Translucence | Light comes through the wheat, so it glows from inside.
+. 20 15 Atmosphere | Dust and haze lift the shadows and soften the far hills.
+
+@amber | film | Storybook grade | green-gold grade, one red accent
+w: The whole room agrees on green and gold, so the one red thing becomes the story. You are waiting for it to ring.
+o: The agreed palette | Neutral colours, and the phone is just furniture.
+s: Storybook colour grade: shadows pushed green, lights pushed gold, everything in the room agreeing, and exactly one saturated red object under a hanging lamp.
+g: whimsical stories, cafés, small shops
+r: blue, two accents, flat white light
+l: Jean-Pierre Jeunet's Delicatessen and Amélie
+m: tealorange | Two colours fighting. Here one colour rules. ;; symmetry | Also a dollhouse, but pastel.
+k: green yellow warm room red phone whimsical amelie cozy vintage film colour
+f: warm funny
+. 49 60 Colour accent | One red object in a green-gold world. It shouts quietly.
+. 52 25 Motivated light | The lamp is in the picture, so the light feels honest.
+. 25 42 Cool contrast | A small blue window keeps the gold from turning to soup.
+. 20 80 Split toning | One tint for shadows, another for highlights.
+
+@chiaro | film | Chiaroscuro | Caravaggio light, candlelit
+w: One light decides what exists. The rest of the room is there and you are not told about it.
+o: The single light | Fill the shadows and it is a photo for a grocery website.
+s: Chiaroscuro still life: one warm light from the left, near-black background, brass pot, cut pomegranate, half-burnt candle on dark wood. Most of the frame in shadow.
+g: food, whisky, portraits, anything expensive
+r: even lighting, white backgrounds
+l: Caravaggio, Georges de La Tour, Barry Lyndon
+m: noir | The same idea with a gun. ;; golden | Soft and outdoors.
+k: candle light dark painting still life rembrandt caravaggio food dark background fruit
+f: warm dark
+. 40 40 Specular highlight | The small bright spot that tells you it is metal.
+. 85 85 Lost edges | Where the object melts into the dark. Your eye finishes it.
+. 53 66 Focal contrast | The lightest thing sits beside the darkest. You look there first.
+. 10 33 Key light direction | Every shadow agrees on where the lamp is.
