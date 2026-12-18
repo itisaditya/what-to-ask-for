@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>What to ask for, new</title>
+<meta name="description" content="Type your words and see them lit as a neon sign in the rain, painted on the back of a truck, cut out of paper. 94 design styles you can push around with a finger, font pairs that say who leads and who stays quiet, and 98 film styles for planning a reel. Save what you make as a video or a picture.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;600;700&family=Archivo:wght@400;500;600;800&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Courier+Prime:wght@400;700&family=Limelight&family=Rozha+One&family=Shrikhand&family=Yellowtail&family=Zilla+Slab:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap">
+<link rel="stylesheet" href="app.css"><meta name="theme-color" content="#131211">
+</head><body>
+
+<main>
+<section id="look">
+  <div id="hero">
+    <div class="hp" id="hp"><canvas id="hc" width="720" height="900" role="img" aria-label="A living scene with your words in it. Touch it."></canvas></div>
+    <div class="ht"><i id="hcar" hidden aria-hidden="true"></i><input id="h0" data-w0 class="wd" aria-label="The loud words" maxlength="40" autocomplete="off" spellcheck="false" enterkeyhint="done" placeholder="Say something"><input id="h1" data-w1 class="wd q" aria-label="The quiet words" maxlength="48" autocomplete="off" spellcheck="false" enterkeyhint="done" placeholder="or say it quietly"><div class="acts"><button class="bt pr" id="ho">Make it yours</button><button class="bt" id="hx">Another place</button></div><button id="mo" class="lk" hidden></button></div>
+  </div>
+  <div id="feel" class="feel"></div>
+  <div class="w"><div id="wall"></div></div>
+</section>
+
+<section id="make" hidden><div class="w">
+  <div id="msheet"><input data-w0 aria-label="The loud words" maxlength="40" autocomplete="off" spellcheck="false" enterkeyhint="done" placeholder="Say something"><input data-w1 aria-label="The quiet words" maxlength="48" autocomplete="off" spellcheck="false" enterkeyhint="done" placeholder="or say it quietly"></div>
+  <div class="strips" id="strips"></div>
+  <button id="toreel" class="reelgo"><b>Plan a reel</b><span>98 film styles, voices, music, sounds</span></button>
+</div></section>
+
+<section id="reel" hidden><div class="w">
+  <div class="rtop"><button class="rd" id="rback" aria-label="Back to Make"></button><h2>Plan a reel</h2></div>
+  <div class="seg sc" id="rtabs" role="tablist"></div>
+  <div data-r="look"><div class="feel in" id="groups"></div><input id="q" class="fd" type="search" placeholder="puppet, gold, creepy, food" aria-label="Search film styles"><p class="dim" id="count" aria-live="polite"></p><div class="grid" id="grid"></div></div>
+  <div data-r="voice" hidden><h2>Who tells it?</h2><p class="dim">They all read the same line. Deepest first in each group.</p><div id="voices"></div></div>
+  <div data-r="music" hidden><h2>Ready-made bands</h2><p class="dim">Nine seconds each, played on real recorded instruments.</p><div class="rows" id="bands"></div><h2>Or add your own instruments</h2><p class="dim">Use earphones. A phone speaker hides the deep ones. No sitar or tabla in this pack.</p><div id="insts"></div></div>
+  <div data-r="sound" hidden><h2>Sound effects</h2><p class="dim">Made in code, not recorded.</p><div id="fx"></div></div>
+  <div data-r="shape" hidden><label class="q" for="about">What's it about?</label><textarea id="about" placeholder="A man who never missed the last bus, until today."></textarea><div id="shapes"></div></div>
+  <p class="dim cred">Pictures and clips come from LemoLab's <a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a> demo films, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cut to 8 seconds. Memphis Diorama is by EianLu, Crayon World 3D by 2nd1st. Footage inside the films keeps its own credits, linked from each clip. Grand piano: Salamander Grand Piano V3 by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Drum kit: MuldjordKit by Lars Muldjord, CC BY 4.0. Other instruments, CC0: Versilian Studios, FreePats, Karoryfer. Voices: Kokoro.</p>
+</div></section>
+</main>
+
+<div id="dock"><div class="seg" id="rooms"><button data-g="look">Look</button><button data-g="make">Make</button></div><button id="sr" class="rd" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L20.500 20.500"/></svg></button><button id="go" class="bt red" hidden><span>Brief</span><b id="gn"></b></button></div>
+<div id="toast" role="status" hidden></div>
+
+<dialog id="l" aria-label="Look" tabindex="-1"><div class="in">
+  <div class="tw">
+    <div class="lf"><div class="pic" id="lp"><img id="lia" alt=""><canvas id="lcv" aria-hidden="true"></canvas><svg class="po" viewBox="0 0 160 200" preserveAspectRatio="none" aria-hidden="true"><path class="ring" pathLength="1" d="M18 40C20 8 70 4 108 9s46 40 44 94-8 88-66 88S6 168 8 104C9 60 24 20 62 12"/></svg><div id="ld"></div><button id="lcap" class="cap" hidden></button></div></div>
+    <div class="tx">
+      <h2 id="ln"></h2>
+      <input id="t0" data-w0 class="wd" aria-label="The loud words, in this look's letters" maxlength="40" autocomplete="off" spellcheck="false" enterkeyhint="done" placeholder="Say something"><input id="t1" data-w1 class="wd q" aria-label="The quiet words" maxlength="48" autocomplete="off" spellcheck="false" enterkeyhint="done" placeholder="or say it quietly">
+      <p id="tw" class="hand"></p>
+      <button class="lk" id="lmo" aria-expanded="false"></button>
+      <div id="lmr" hidden>
+        <p id="lfn" class="dim"></p><p id="lw"></p><p id="la" class="dim"></p><ol id="lt"></ol>
+        <h3>Say this to Claude</h3><input id="lth" class="fd" type="text" autocomplete="off" placeholder="Your thing, like: a chai stall" aria-label="What should be in the picture?"><button class="say" id="ls"><span id="lsay"></span><small id="lcp"></small></button>
+        <a id="lik" target="_blank" rel="noopener">See the real thing</a>
+      </div>
+    </div>
+  </div>
+  <div class="bot"><button class="rd cl" id="lx" aria-label="Close"></button><button class="bt mk" id="lmake">Make it</button><button class="rd" id="lmk" aria-label="Circle it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6C9 2 19 3 20.500 11S15 22 9 20.500 2 12 4.500 7.500 11 3 15 4.500"/></svg></button><button class="rd" id="lpv" aria-label="Previous"></button><button class="rd nx" id="lnx" aria-label="Next"></button></div>
+</div></dialog>
+
+<dialog id="d" aria-label="Design word"><div class="in">
+  <button class="big" id="dbig" aria-label="Switch between with it and without it"></button>
+  <div class="tx"><div class="seg" id="dsw"><button data-w="b">Without it</button><button data-w="a">With it</button></div><h2 id="dn"></h2><p id="dl"></p><button class="say" id="ds"><span id="dsay"></span><small id="dcp"></small></button><p class="dim" id="dw"></p></div>
+  <div class="bot"><button class="rd cl" id="dx" aria-label="Close"></button><button class="bt mk" id="dm"></button><button class="rd" id="dp" aria-label="Previous"></button><button class="rd nx" id="dnx" aria-label="Next"></button></div>
+</div></dialog>
+
+<dialog id="v" aria-label="Film style"><div class="in">
+  <video id="vid" playsinline loop controls preload="auto"></video>
+  <div class="tx"><h2 id="vn"></h2><p id="vl"></p><p class="dim" id="vs"></p><p class="dim" id="vu"></p><p id="vw"></p><p class="dim">Lemo-Opuscar by LemoLab, CC BY 4.0, cut to 8 seconds. <a id="vc" target="_blank" rel="noopener">Who made the parts</a></p></div>
+  <div class="bot"><button class="rd cl" id="vx" aria-label="Close"></button><button class="bt mk" id="vm"></button><button class="rd" id="vp" aria-label="Previous"></button><button class="rd nx" id="vnx" aria-label="Next"></button></div>
+</div></dialog>
+
+<dialog id="f" aria-label="Search"><div class="in">
+  <div class="seek"><input id="dq" class="fd" type="search" placeholder="glowing signs in rain" aria-label="Describe it badly" enterkeyhint="search"><button class="bt" id="fx2">Done</button></div>
+  <button class="bt wide" id="nb" hidden>Show it a picture instead</button>
+  <p id="din" class="dim" aria-live="polite"></p>
+  <div id="fr"></div>
+</div></dialog>
+
+<dialog id="nm" aria-label="Name a picture"><div class="in nar">
+  <h2>What's this look called?</h2>
+  <p>A poster, a film frame, an app screen. Claude looks at it and gives you the words.</p>
+  <input id="nf" type="file" accept="image/*" hidden><button id="np">Choose a picture</button>
+  <button class="bt red wide" id="ng" disabled>Name it</button>
+  <p class="dim" id="ns" aria-live="polite"></p>
+  <div id="nr"></div>
+  <button class="x" id="nx" aria-label="Close"></button>
+</div></dialog>
+
+<dialog id="b" aria-label="Your brief"><div class="in nar">
+  <h2>Your brief</h2><p class="dim">Paste it to Claude. Change anything first.</p>
+  <div id="bfor"><input id="want" class="fd" aria-label="What is it for?" placeholder="What’s it for? A friend’s café"><div class="feel in" id="mgrid"></div></div>
+  <textarea id="bt" aria-label="Brief text"></textarea>
+  <button class="bt red wide" id="cp" autofocus>Copy brief</button><button class="lk" id="clr">Clear everything I circled</button>
+  <button class="x" id="bx" aria-label="Close"></button>
+</div></dialog>
+
+<div id="desk" hidden>
+  <div id="dkstage"><div id="dkw"><canvas id="dkbig" width="720" height="900" tabindex="0" aria-label="Your piece. Drag the words to move them. Touch anything else to play with it."></canvas><svg id="dkm" viewBox="0 0 1080 1350" aria-hidden="true"></svg><div id="dkp" role="slider" aria-label="Pull to resize" aria-valuenow="1" tabindex="0"></div></div></div>
+  <div id="dkn" class="hand" aria-live="polite"></div>
+  <div id="dkt"><div id="pw" hidden><input id="a1" data-w0 aria-label="The loud words" maxlength="40" autocomplete="off" spellcheck="false" enterkeyhint="done"><input id="b1" data-w1 aria-label="The quiet words" maxlength="48" autocomplete="off" spellcheck="false" enterkeyhint="done"></div><div id="pl" class="run"></div><div id="pi" class="run" hidden></div></div>
+  <div class="dkb"><button class="rd" id="dkx" aria-label="Back"></button><div class="seg" id="dks2"><button data-p="pw">Words</button><button data-p="pl">Letters</button><button data-p="pi">Paint</button></div><button class="bt red" id="dks" hidden>Save</button>
+   <div id="sv" hidden><button class="bt red" id="svv">Video</button><button class="bt" id="svp">Picture</button><button class="bt" id="dkr">Start over</button></div></div>
+</div>
+
+<script src="mp4.js"></script><script src="data.js"></script><script src="base.js"></script><script src="type.js"></script><script src="alive.js"></script><script src="scene.js"></script><script src="street.js"></script><script src="studio.js"></script><script src="app.js"></script>
+</body></html>
